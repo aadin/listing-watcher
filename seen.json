@@ -318,7 +318,7 @@
   "m38583695028": {
     "status": "on_sale",
     "price": 6500,
-    "last_checked": 1797864693,
+    "last_checked": 1797864961,
     "title": "【新品】ベイブレードBBC-04 スーパーコントロールベイブレード ヴァリアレス",
     "condition": "🆕 Brand New/Unused",
     "shipping": "📦 Buyer Pays",
@@ -1589,7 +1589,7 @@
   },
   "m12208978899": {
     "status": "on_sale",
-    "last_checked": 1797864693,
+    "last_checked": 1797864961,
     "price": 1111,
     "title": "ビッグバンペガシス F:D BB-105 メタルファイトベイブレード",
     "condition": "📦 Very Good",
@@ -2116,7 +2116,7 @@
   "m71457532725": {
     "status": "on_sale",
     "price": 1980,
-    "last_checked": 1797864693,
+    "last_checked": 1797864961,
     "title": "メタルファイトベイブレード　エルドラゴデストロイ",
     "condition": "📦 Excellent",
     "shipping": "📦 Buyer Pays",
@@ -2138,7 +2138,7 @@
   "m53188124996": {
     "status": "on_sale",
     "price": 3980,
-    "last_checked": 1797864693,
+    "last_checked": 1797864961,
     "title": "ビッグバンペガシス&ファントムオリオン スーパーコントロールベイブレード",
     "condition": "📦 Fair",
     "shipping": "📦 Buyer Pays",
@@ -7421,7 +7421,7 @@
     "status": "on_sale",
     "price": 2300,
     "title": "ベイブレード　スーパーコントロール まとめ売り",
-    "last_checked": 1797864693,
+    "last_checked": 1797864961,
     "condition": "📦 Very Good",
     "shipping": "📦 Buyer Pays",
     "category": "Bulk Lot",
@@ -8633,7 +8633,7 @@
     "status": "on_sale",
     "price": 20000,
     "title": "新品未開封　スーパーコントロールベイブレード専用スタジアム",
-    "last_checked": 1797864693,
+    "last_checked": 1797864961,
     "condition": "🆕 Brand New/Unused",
     "shipping": "📦 Buyer Pays",
     "category": "Stadium",
@@ -13581,7 +13581,7 @@
         "timestamp": 1793451996
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m14998927199": {
     "status": "on_sale",
@@ -13643,7 +13643,7 @@
         "timestamp": 1788411055
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m52568958648": {
     "status": "sold",
@@ -14755,7 +14755,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m98792568277": {
     "status": "on_sale",
@@ -14781,7 +14781,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m39488007859": {
     "status": "sold",
@@ -17399,7 +17399,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m42995435075": {
     "status": "on_sale",
@@ -18557,7 +18557,7 @@
         "timestamp": 1789546265
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m43766487621": {
     "status": "on_sale",
@@ -19091,7 +19091,7 @@
         "timestamp": 1791034335
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m80601811594": {
     "status": "on_sale",
@@ -20118,7 +20118,7 @@
     "last_checked": 1795884224
   },
   "amz_B0H861Y9Y3": {
-    "status": "sold",
+    "status": "on_sale",
     "price": 5643,
     "title": "タカラトミー(TAKARA TOMY) BEYBLADE X ベイブレードX UX-21 ヘルズネザーデッキセット",
     "condition": "🆕 Brand New (Amazon)",
@@ -21327,11 +21327,15 @@
       {
         "price": 5643,
         "timestamp": 1797854769
+      },
+      {
+        "price": 5643,
+        "timestamp": 1797864961
       }
     ],
-    "last_checked": 1797864693,
-    "availability": "❌ Out of Stock",
-    "stock_qty": 0
+    "last_checked": 1797864961,
+    "availability": "⚠️ Only 1 left",
+    "stock_qty": 1
   },
   "m65805938765": {
     "status": "on_sale",
@@ -23205,7 +23209,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m16384605318": {
     "status": "sold",
@@ -24957,7 +24961,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m53574543091": {
     "status": "on_sale",
@@ -28674,7 +28678,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "amz_B0CQ3HMP9M": {
     "status": "on_sale",
@@ -28845,7 +28849,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693,
+    "last_checked": 1797864961,
     "stock_qty": 3
   },
   "amz_B0GG8QM8YS": {
@@ -28855,7 +28859,7 @@
     "condition": "🆕 Brand New (Amazon)",
     "shipping": "🚚 Prime / Amazon JP",
     "category": "Amazon Beyblade X",
-    "availability": "✅ In Stock",
+    "availability": "⚠️ Only 18 left",
     "image": "https://m.media-amazon.com/images/I/61D91mQOqYL._AC_UL320_.jpg",
     "url": "https://www.amazon.co.jp/dp/B0GG8QM8YS",
     "seller_id": "Amazon.co.jp",
@@ -28989,8 +28993,8 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693,
-    "stock_qty": null
+    "last_checked": 1797864961,
+    "stock_qty": 18
   },
   "amz_B0DN6XN4VQ": {
     "status": "on_sale",
@@ -32757,7 +32761,7 @@
     "url": "https://www.amazon.co.jp/dp/B0GSTMQB77",
     "seller_id": "Amazon.co.jp",
     "price_history": [],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "amz_B0FM4GRXV4": {
     "status": "on_sale",
@@ -35888,7 +35892,7 @@
         "timestamp": 1797860163
       }
     ],
-    "last_checked": 1797864693,
+    "last_checked": 1797864961,
     "stock_qty": null
   },
   "m76017534605": {
@@ -36502,7 +36506,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m30322197969": {
     "status": "on_sale",
@@ -37120,7 +37124,7 @@
         "timestamp": 1797858106
       }
     ],
-    "last_checked": 1797864693,
+    "last_checked": 1797864961,
     "stock_qty": null
   },
   "m45398533976": {
@@ -37759,13 +37763,13 @@
     "last_checked": 1797855974
   },
   "amz_B0HJ7CPXJ6": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 1400,
     "title": "タカラトミー(TAKARA TOMY) BEYBLADE X ベイブレードX BX-56 ストリングランチャーL ホワイト×バイオレット",
     "condition": "🆕 Brand New (Amazon)",
     "shipping": "🚚 Prime / Amazon JP",
     "category": "Amazon Beyblade X",
-    "availability": "✅ In Stock",
+    "availability": "❌ Out of Stock",
     "image": "https://m.media-amazon.com/images/I/51zpUItfErL._AC_UL320_.jpg",
     "url": "https://www.amazon.co.jp/dp/B0HJ7CPXJ6",
     "seller_id": "Amazon.co.jp",
@@ -37843,8 +37847,8 @@
         "timestamp": 1797864693
       }
     ],
-    "last_checked": 1797864693,
-    "stock_qty": null
+    "last_checked": 1797864961,
+    "stock_qty": 0
   },
   "m63614631013": {
     "status": "on_sale",
@@ -38068,7 +38072,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m24958771536": {
     "status": "on_sale",
@@ -38441,7 +38445,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m90496940951": {
     "status": "on_sale",
@@ -41126,7 +41130,7 @@
         "timestamp": 1797855974
       }
     ],
-    "last_checked": 1797864693,
+    "last_checked": 1797864961,
     "stock_qty": 4
   },
   "amz_B0GH8TNWVM": {
@@ -41648,7 +41652,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m46584693320": {
     "status": "on_sale",
@@ -42847,7 +42851,7 @@
         "timestamp": 1792056101
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m16321933995": {
     "status": "sold",
@@ -44585,7 +44589,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m24823028615": {
     "status": "on_sale",
@@ -44752,7 +44756,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "amz_B0F98ZTN18": {
     "status": "on_sale",
@@ -46017,7 +46021,7 @@
         "timestamp": 1792586099
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m35246627932": {
     "status": "on_sale",
@@ -46370,7 +46374,7 @@
         "timestamp": 1792586099
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m17873638588": {
     "status": "on_sale",
@@ -48399,7 +48403,7 @@
         "timestamp": 1792586099
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m81226200204": {
     "status": "sold",
@@ -52035,7 +52039,7 @@
         "timestamp": 1797855974
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m97471204367": {
     "status": "on_sale",
@@ -53763,7 +53767,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m99000912805": {
     "status": "on_sale",
@@ -54255,7 +54259,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m10686648788": {
     "status": "on_sale",
@@ -54411,7 +54415,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m73267949976": {
     "status": "on_sale",
@@ -54503,7 +54507,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m82809265848": {
     "status": "on_sale",
@@ -54535,7 +54539,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m15831069322": {
     "status": "sold",
@@ -54599,7 +54603,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m57044888946": {
     "status": "on_sale",
@@ -54671,7 +54675,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m24125659452": {
     "status": "on_sale",
@@ -56879,7 +56883,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m89532690950": {
     "status": "sold",
@@ -57982,14 +57986,14 @@
     "last_checked": 1797854769
   },
   "amz_B0H19XNXW2": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 1580,
     "title": "タカラトミー(TAKARA TOMY) BEYBLADE X ベイブレードX BX-51 ストリングランチャー ブラック×グリーン",
     "condition": "🆕 Brand New (Amazon)",
     "shipping": "🚚 Prime / Amazon JP",
     "category": "Amazon Beyblade X",
-    "availability": "⚠️ Only 1 left",
-    "stock_qty": 1,
+    "availability": "❌ Out of Stock",
+    "stock_qty": 0,
     "image": "https://m.media-amazon.com/images/I/51gwI+uzFUL._AC_UL320_.jpg",
     "url": "https://www.amazon.co.jp/dp/B0H19XNXW2",
     "seller_id": "Amazon.co.jp",
@@ -58035,7 +58039,7 @@
         "timestamp": 1797864693
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "amz_B0GS4M7T5B": {
     "status": "sold",
@@ -61426,7 +61430,7 @@
     "url": "https://www.amazon.co.jp/dp/B0G6JDWLYY",
     "seller_id": "Amazon.co.jp",
     "price_history": [],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m94988575772": {
     "status": "sold",
@@ -63086,7 +63090,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m69922864858": {
     "status": "sold",
@@ -65030,7 +65034,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m98591227189": {
     "status": "on_sale",
@@ -65210,7 +65214,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m91795206039": {
     "status": "on_sale",
@@ -65254,7 +65258,7 @@
         "timestamp": 1797862269
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m78973365905": {
     "status": "sold",
@@ -65306,7 +65310,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m46453828519": {
     "status": "on_sale",
@@ -65402,7 +65406,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m85318868696": {
     "status": "on_sale",
@@ -66726,7 +66730,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m56905083609": {
     "status": "on_sale",
@@ -67522,7 +67526,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m34140524625": {
     "status": "sold",
@@ -69718,7 +69722,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m83391376553": {
     "status": "sold",
@@ -72402,7 +72406,7 @@
         "timestamp": 1795881705
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "2JZQt45hK2eRNPnUyMXyZV": {
     "status": "on_sale",
@@ -72426,7 +72430,7 @@
         "timestamp": 1795881705
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "2JZQt4ropd6AvqZBU9AJN7": {
     "status": "on_sale",
@@ -72450,7 +72454,7 @@
         "timestamp": 1795881705
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m83945224735": {
     "status": "sold",
@@ -72966,7 +72970,7 @@
         "timestamp": 1797862269
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m95429654347": {
     "status": "sold",
@@ -74258,7 +74262,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m43059953259": {
     "status": "on_sale",
@@ -74638,7 +74642,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m44054379826": {
     "status": "sold",
@@ -75134,7 +75138,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m32624369537": {
     "status": "sold",
@@ -75902,7 +75906,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m66074766945": {
     "status": "on_sale",
@@ -76406,7 +76410,7 @@
         "timestamp": 1795881705
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m25453726777": {
     "status": "on_sale",
@@ -76618,7 +76622,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m73122710136": {
     "status": "sold",
@@ -77070,7 +77074,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m80755178670": {
     "status": "sold",
@@ -78958,7 +78962,7 @@
         "timestamp": 1797862584
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m75199122102": {
     "status": "on_sale",
@@ -79338,7 +79342,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m42207846764": {
     "status": "on_sale",
@@ -79362,7 +79366,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "amz_B0FCYRBYS2": {
     "status": "sold",
@@ -79406,7 +79410,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m29084275235": {
     "status": "on_sale",
@@ -79486,7 +79490,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m82072848456": {
     "status": "on_sale",
@@ -79506,7 +79510,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m19069664068": {
     "status": "on_sale",
@@ -79526,7 +79530,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m17216698367": {
     "status": "on_sale",
@@ -79546,7 +79550,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m13831271671": {
     "status": "on_sale",
@@ -79566,7 +79570,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m25956296427": {
     "status": "on_sale",
@@ -79586,7 +79590,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m60478741057": {
     "status": "on_sale",
@@ -79606,7 +79610,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m48917533555": {
     "status": "on_sale",
@@ -79626,7 +79630,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m74424217365": {
     "status": "on_sale",
@@ -79646,7 +79650,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m76406992384": {
     "status": "on_sale",
@@ -79666,7 +79670,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m94769522487": {
     "status": "on_sale",
@@ -79710,7 +79714,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m20960979308": {
     "status": "on_sale",
@@ -79754,7 +79758,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m69585362350": {
     "status": "on_sale",
@@ -79774,7 +79778,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m84445125211": {
     "status": "on_sale",
@@ -79794,7 +79798,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m69291165885": {
     "status": "on_sale",
@@ -79814,7 +79818,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m78015533585": {
     "status": "on_sale",
@@ -79834,7 +79838,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m21480073846": {
     "status": "on_sale",
@@ -79854,7 +79858,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m43820558375": {
     "status": "on_sale",
@@ -79874,7 +79878,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m72811487118": {
     "status": "on_sale",
@@ -79894,7 +79898,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m66823099642": {
     "status": "on_sale",
@@ -79914,7 +79918,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m97981798164": {
     "status": "on_sale",
@@ -79934,7 +79938,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m53397048866": {
     "status": "on_sale",
@@ -79954,7 +79958,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m77690347984": {
     "status": "on_sale",
@@ -79974,7 +79978,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m84576265964": {
     "status": "on_sale",
@@ -79998,7 +80002,7 @@
         "timestamp": 1797861822
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m86325593887": {
     "status": "on_sale",
@@ -80038,7 +80042,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m94678449112": {
     "status": "on_sale",
@@ -80058,7 +80062,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m75935589002": {
     "status": "on_sale",
@@ -80078,7 +80082,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m74867271105": {
     "status": "on_sale",
@@ -80098,7 +80102,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m13039820017": {
     "status": "on_sale",
@@ -80118,7 +80122,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m24709809570": {
     "status": "on_sale",
@@ -80138,7 +80142,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m85612295334": {
     "status": "on_sale",
@@ -80158,7 +80162,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m31589515238": {
     "status": "on_sale",
@@ -80178,7 +80182,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m80587996729": {
     "status": "on_sale",
@@ -80198,7 +80202,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m23002622781": {
     "status": "on_sale",
@@ -80218,7 +80222,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m12306921611": {
     "status": "on_sale",
@@ -80238,7 +80242,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m57858073667": {
     "status": "on_sale",
@@ -80258,7 +80262,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m71015839452": {
     "status": "on_sale",
@@ -80278,7 +80282,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m51312041210": {
     "status": "on_sale",
@@ -80298,7 +80302,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m99769348206": {
     "status": "on_sale",
@@ -80318,7 +80322,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m53037484334": {
     "status": "on_sale",
@@ -80338,7 +80342,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m10567113106": {
     "status": "on_sale",
@@ -80358,7 +80362,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m83423055083": {
     "status": "on_sale",
@@ -80378,7 +80382,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m49183017610": {
     "status": "on_sale",
@@ -80398,7 +80402,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m38182643006": {
     "status": "on_sale",
@@ -80418,7 +80422,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m54173052987": {
     "status": "on_sale",
@@ -80438,7 +80442,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m93150156808": {
     "status": "on_sale",
@@ -80458,7 +80462,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m26802691383": {
     "status": "on_sale",
@@ -80478,7 +80482,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m13825278977": {
     "status": "on_sale",
@@ -80498,7 +80502,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m48799993529": {
     "status": "on_sale",
@@ -80518,7 +80522,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m97394679369": {
     "status": "on_sale",
@@ -80538,7 +80542,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m35789508341": {
     "status": "on_sale",
@@ -80558,7 +80562,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m71264833438": {
     "status": "on_sale",
@@ -80578,7 +80582,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m54562867236": {
     "status": "on_sale",
@@ -80598,7 +80602,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m78835221934": {
     "status": "on_sale",
@@ -80618,7 +80622,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m92980949153": {
     "status": "on_sale",
@@ -80638,7 +80642,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m91975897323": {
     "status": "on_sale",
@@ -80658,7 +80662,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m28106561717": {
     "status": "on_sale",
@@ -80678,7 +80682,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m68460979582": {
     "status": "on_sale",
@@ -80698,7 +80702,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m82588835693": {
     "status": "on_sale",
@@ -80718,7 +80722,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m32985657988": {
     "status": "on_sale",
@@ -80738,7 +80742,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m14282005259": {
     "status": "on_sale",
@@ -80758,7 +80762,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m17337976718": {
     "status": "on_sale",
@@ -80778,7 +80782,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m70583219760": {
     "status": "on_sale",
@@ -80798,7 +80802,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m73996361818": {
     "status": "on_sale",
@@ -80818,7 +80822,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m46936504755": {
     "status": "on_sale",
@@ -80838,7 +80842,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m65762813123": {
     "status": "on_sale",
@@ -80858,7 +80862,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m38217009333": {
     "status": "on_sale",
@@ -80878,7 +80882,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m28720686352": {
     "status": "on_sale",
@@ -80898,7 +80902,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m21271407928": {
     "status": "on_sale",
@@ -80918,7 +80922,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m14874858767": {
     "status": "on_sale",
@@ -80938,7 +80942,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m12750719329": {
     "status": "on_sale",
@@ -80958,7 +80962,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m81661910965": {
     "status": "on_sale",
@@ -81078,7 +81082,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m77601618412": {
     "status": "on_sale",
@@ -81118,7 +81122,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m84065160611": {
     "status": "on_sale",
@@ -81158,7 +81162,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m23967597162": {
     "status": "on_sale",
@@ -81218,7 +81222,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m24295047151": {
     "status": "on_sale",
@@ -81258,7 +81262,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m69064144639": {
     "status": "on_sale",
@@ -81278,7 +81282,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m52178898993": {
     "status": "on_sale",
@@ -81338,7 +81342,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m40605387219": {
     "status": "on_sale",
@@ -81378,7 +81382,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m58534257030": {
     "status": "on_sale",
@@ -81398,7 +81402,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m39607391566": {
     "status": "on_sale",
@@ -81458,7 +81462,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m64525343275": {
     "status": "on_sale",
@@ -81478,7 +81482,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m44354867229": {
     "status": "on_sale",
@@ -81498,7 +81502,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m47388474483": {
     "status": "on_sale",
@@ -81518,7 +81522,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m87287704509": {
     "status": "on_sale",
@@ -81538,7 +81542,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m98541083097": {
     "status": "on_sale",
@@ -81558,7 +81562,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m27202765391": {
     "status": "on_sale",
@@ -81578,7 +81582,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m41783431157": {
     "status": "on_sale",
@@ -81618,7 +81622,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m94197170775": {
     "status": "on_sale",
@@ -81638,7 +81642,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m68855969536": {
     "status": "on_sale",
@@ -81658,7 +81662,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m64736031434": {
     "status": "on_sale",
@@ -81678,7 +81682,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m50124533356": {
     "status": "on_sale",
@@ -81738,7 +81742,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m88690045818": {
     "status": "on_sale",
@@ -81758,7 +81762,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m85483253580": {
     "status": "on_sale",
@@ -81778,7 +81782,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m89456028204": {
     "status": "on_sale",
@@ -81798,7 +81802,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m18382487956": {
     "status": "on_sale",
@@ -81822,7 +81826,7 @@
         "timestamp": 1797861822
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m96627903454": {
     "status": "on_sale",
@@ -81842,7 +81846,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m36788390440": {
     "status": "on_sale",
@@ -81866,7 +81870,7 @@
         "timestamp": 1797858675
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m85786129664": {
     "status": "on_sale",
@@ -81886,7 +81890,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m47447030342": {
     "status": "on_sale",
@@ -81926,7 +81930,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m91859596967": {
     "status": "on_sale",
@@ -81966,7 +81970,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m46813105271": {
     "status": "on_sale",
@@ -81986,7 +81990,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m55515004208": {
     "status": "on_sale",
@@ -82006,7 +82010,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m14340439872": {
     "status": "on_sale",
@@ -82026,7 +82030,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "2Jb762pc5PduiSGQKQa95F": {
     "status": "on_sale",
@@ -82046,7 +82050,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m45413638383": {
     "status": "on_sale",
@@ -82066,7 +82070,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m17617865985": {
     "status": "on_sale",
@@ -82818,7 +82822,7 @@
         "timestamp": 1797858106
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m36684615598": {
     "status": "on_sale",
@@ -83102,7 +83106,7 @@
         "timestamp": 1797857472
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m46793522181": {
     "status": "on_sale",
@@ -84522,7 +84526,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m59661230736": {
     "status": "on_sale",
@@ -85246,7 +85250,7 @@
         "timestamp": 1797855974
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m15688605014": {
     "status": "on_sale",
@@ -86286,7 +86290,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m73516565644": {
     "status": "on_sale",
@@ -86646,7 +86650,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m92837547317": {
     "status": "on_sale",
@@ -86666,7 +86670,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m82414561443": {
     "status": "on_sale",
@@ -86686,7 +86690,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m46416687612": {
     "status": "on_sale",
@@ -86706,7 +86710,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "amz_B0HWKW3T35": {
     "status": "sold",
@@ -86756,7 +86760,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "amz_B0H8R3Z3JT": {
     "status": "on_sale",
@@ -86780,7 +86784,7 @@
         "timestamp": 1797856572
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "amz_B0HRJNS68T": {
     "status": "sold",
@@ -86813,14 +86817,14 @@
     "last_checked": 1797854769
   },
   "amz_B0HMGLP55V": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 2280,
     "title": "タカラトミー(TAKARA TOMY) BEYBLADE X ベイブレードX BX-54 ブースター ジークスペリオン 0-70LP",
     "condition": "🆕 Brand New (Amazon)",
     "shipping": "🚚 Prime / Amazon JP",
     "category": "Amazon Beyblade X",
-    "availability": "✅ In Stock",
-    "stock_qty": null,
+    "availability": "❌ Out of Stock",
+    "stock_qty": 0,
     "image": "https://m.media-amazon.com/images/I/61-v+-EpzAL._AC_UL320_.jpg",
     "url": "https://www.amazon.co.jp/dp/B0HMGLP55V",
     "seller_id": "Amazon.co.jp",
@@ -86830,7 +86834,7 @@
         "timestamp": 1797864693
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "amz_B0HMS7FWVK": {
     "status": "sold",
@@ -86848,14 +86852,14 @@
     "last_checked": 1797854769
   },
   "amz_B0H4PK66SN": {
-    "status": "sold",
+    "status": "on_sale",
     "price": 6111,
     "title": "タカラトミー(TAKARA TOMY) BEYBLADE X ベイブレードX BX-00 スターター ストームペガシス 3-70RA",
     "condition": "🆕 Brand New (Amazon)",
     "shipping": "🚚 Prime / Amazon JP",
     "category": "Amazon Beyblade X",
-    "availability": "❌ Out of Stock",
-    "stock_qty": 0,
+    "availability": "⚠️ Only 2 left",
+    "stock_qty": 2,
     "image": "https://m.media-amazon.com/images/I/61CFyvfN1XL._AC_UL320_.jpg",
     "url": "https://www.amazon.co.jp/dp/B0H4PK66SN",
     "seller_id": "Amazon.co.jp",
@@ -86863,19 +86867,23 @@
       {
         "price": 6111,
         "timestamp": 1797854769
+      },
+      {
+        "price": 6111,
+        "timestamp": 1797864961
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "amz_B0H4PPV8MR": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 4080,
     "title": "タカラトミー(TAKARA TOMY) BEYBLADE X ベイブレードX UX-20 スターター グローリーワルキューレ LF",
     "condition": "🆕 Brand New (Amazon)",
     "shipping": "🚚 Prime / Amazon JP",
     "category": "Amazon Beyblade X",
-    "availability": "✅ In Stock",
-    "stock_qty": null,
+    "availability": "❌ Out of Stock",
+    "stock_qty": 0,
     "image": "https://m.media-amazon.com/images/I/61UYOrroRUL._AC_UL320_.jpg",
     "url": "https://www.amazon.co.jp/dp/B0H4PPV8MR",
     "seller_id": "Amazon.co.jp",
@@ -86885,17 +86893,17 @@
         "timestamp": 1797864693
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "amz_B0H1B5QDJK": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 3164,
     "title": "タカラトミー(TAKARA TOMY) BEYBLADE X ベイブレードX CX-18 ランダムブースター ブラキオウィップセレクト",
     "condition": "🆕 Brand New (Amazon)",
     "shipping": "🚚 Prime / Amazon JP",
     "category": "Amazon Beyblade X",
-    "availability": "✅ In Stock",
-    "stock_qty": null,
+    "availability": "❌ Out of Stock",
+    "stock_qty": 0,
     "image": "https://m.media-amazon.com/images/I/713NbKuawIL._AC_UL320_.jpg",
     "url": "https://www.amazon.co.jp/dp/B0H1B5QDJK",
     "seller_id": "Amazon.co.jp",
@@ -86905,7 +86913,7 @@
         "timestamp": 1797864693
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "amz_B0GS4F6977": {
     "status": "sold",
@@ -86923,14 +86931,14 @@
     "last_checked": 1797854769
   },
   "amz_B0GMF7QZQB": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 9088,
     "title": "タカラトミー(TAKARA TOMY) CX-16 スタートダッシュセットC",
     "condition": "🆕 Brand New (Amazon)",
     "shipping": "🚚 Prime / Amazon JP",
     "category": "Amazon Beyblade X",
-    "availability": "✅ In Stock",
-    "stock_qty": null,
+    "availability": "❌ Out of Stock",
+    "stock_qty": 0,
     "image": "https://m.media-amazon.com/images/I/61poLro7mLL._AC_UL320_.jpg",
     "url": "https://www.amazon.co.jp/dp/B0GMF7QZQB",
     "seller_id": "Amazon.co.jp",
@@ -86940,7 +86948,7 @@
         "timestamp": 1797864693
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "amz_B0GMDYS21K": {
     "status": "sold",
@@ -86990,7 +86998,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "amz_B0G3GJL5VN": {
     "status": "sold",
@@ -87055,7 +87063,7 @@
         "timestamp": 1797855974
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m34545373097": {
     "status": "on_sale",
@@ -87075,7 +87083,7 @@
         "timestamp": 1797855974
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m15808695688": {
     "status": "on_sale",
@@ -87095,7 +87103,7 @@
         "timestamp": 1797855974
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "amz_B0HR87SKKG": {
     "status": "sold",
@@ -87145,7 +87153,7 @@
         "timestamp": 1797855974
       }
     ],
-    "last_checked": 1797864405
+    "last_checked": 1797864961
   },
   "amz_B0HK7TP2BP": {
     "status": "sold",
@@ -87238,7 +87246,7 @@
         "timestamp": 1797856296
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "amz_B0G1QZR681": {
     "status": "sold",
@@ -87303,7 +87311,7 @@
         "timestamp": 1797857472
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "amz_B0HSQTY8MC": {
     "status": "sold",
@@ -87338,7 +87346,7 @@
         "timestamp": 1797858985
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m22641852857": {
     "status": "on_sale",
@@ -87358,7 +87366,7 @@
         "timestamp": 1797860163
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m89872101191": {
     "status": "on_sale",
@@ -87378,7 +87386,7 @@
         "timestamp": 1797861822
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m43665155899": {
     "status": "on_sale",
@@ -87398,7 +87406,7 @@
         "timestamp": 1797861964
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m94780149488": {
     "status": "on_sale",
@@ -87418,7 +87426,7 @@
         "timestamp": 1797861964
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m27190130318": {
     "status": "on_sale",
@@ -87438,7 +87446,7 @@
         "timestamp": 1797861964
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "amz_B0H837N7KL": {
     "status": "sold",
@@ -87473,7 +87481,7 @@
         "timestamp": 1797862269
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m34026019332": {
     "status": "on_sale",
@@ -87493,7 +87501,7 @@
         "timestamp": 1797862269
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m48768433937": {
     "status": "on_sale",
@@ -87513,7 +87521,7 @@
         "timestamp": 1797862269
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m41480975835": {
     "status": "on_sale",
@@ -87573,7 +87581,7 @@
         "timestamp": 1797862584
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m25452146562": {
     "status": "on_sale",
@@ -87593,7 +87601,7 @@
         "timestamp": 1797862584
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m39394377687": {
     "status": "on_sale",
@@ -87613,7 +87621,7 @@
         "timestamp": 1797862584
       }
     ],
-    "last_checked": 1797864693
+    "last_checked": 1797864961
   },
   "m42606791344": {
     "status": "on_sale",
