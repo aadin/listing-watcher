@@ -1,7 +1,7 @@
 {
   "m43650334872": {
-    "status": "on_sale",
-    "last_checked": 1794404499,
+    "status": "sold",
+    "last_checked": 1797855974,
     "price": 444,
     "title": "ベイブレード メタルファイト メタルウィール　パーツ",
     "condition": "📦 Fair",
@@ -125,8 +125,8 @@
   },
   "m61243475729": {
     "status": "on_sale",
-    "last_checked": 1794404499,
-    "price": 10500,
+    "last_checked": 1797855974,
+    "price": 10300,
     "title": "ビッグバンペガシス　ストームペガシス　ギャラクシーペガシス　まとめ売り　4",
     "condition": "📦 Fair",
     "shipping": "📦 Buyer Pays",
@@ -158,12 +158,16 @@
       {
         "price": 10500,
         "timestamp": 1794090099
+      },
+      {
+        "price": 10300,
+        "timestamp": 1797855974
       }
     ]
   },
   "m37953354406": {
     "status": "on_sale",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "price": 2500,
     "title": "メタルファイトベイブレード　ライトニングエルドラゴ極龍Ｖｅｒ．",
     "condition": "📦 Fair",
@@ -181,8 +185,8 @@
   },
   "m25674347892": {
     "status": "on_sale",
-    "last_checked": 1794404499,
-    "price": 66111,
+    "last_checked": 1797855974,
+    "price": 65900,
     "title": "ベイブレード ランダムブースター vol.8 まとめ売り　ジェイドジュピター",
     "condition": "📦 Fair",
     "shipping": "📦 Buyer Pays",
@@ -210,12 +214,16 @@
       {
         "price": 66111,
         "timestamp": 1794090099
+      },
+      {
+        "price": 65900,
+        "timestamp": 1797855974
       }
     ]
   },
   "m25190099534": {
     "status": "on_sale",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "price": 7799,
     "title": "BEYBLADE X BX-00 スターター ストームペガシス 3-70RA２個",
     "condition": "🆕 Brand New/Unused",
@@ -310,7 +318,7 @@
   "m38583695028": {
     "status": "on_sale",
     "price": 6500,
-    "last_checked": 1797854769,
+    "last_checked": 1797855974,
     "title": "【新品】ベイブレードBBC-04 スーパーコントロールベイブレード ヴァリアレス",
     "condition": "🆕 Brand New/Unused",
     "shipping": "📦 Buyer Pays",
@@ -345,7 +353,7 @@
   },
   "m63875932034": {
     "status": "on_sale",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "price": 7000,
     "title": "メタルファイト　ベイブレード　マーキュリーアヌビウス",
     "condition": "✨ Like New",
@@ -627,7 +635,7 @@
   },
   "m13501077767": {
     "status": "on_sale",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "price": 4555,
     "title": "BEYBLADE X BX-00 スターター ストームペガシス 3-70RA",
     "condition": "🆕 Brand New/Unused",
@@ -807,7 +815,7 @@
   },
   "m44642016506": {
     "status": "on_sale",
-    "last_checked": 1797854769,
+    "last_checked": 1797855974,
     "price": 2900,
     "condition": "🆕 Brand New/Unused",
     "shipping": "📦 Buyer Pays",
@@ -833,14 +841,14 @@
   },
   "m20094755353": {
     "status": "on_sale",
-    "last_checked": 1794404496,
-    "price": 6400,
+    "last_checked": 1797855974,
+    "price": 5900,
     "condition": "🆕 Brand New/Unused",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
-    "image": "https://static.mercdn.net/thumb/item/webp/m20094755353_1.jpg?1783856915",
+    "image": "https://static.mercdn.net/thumb/item/jpeg/m20094755353_1.jpg?1783856915",
     "url": "https://jp.mercari.com/item/m20094755353",
-    "seller_id": "477770270",
+    "seller_id": 477770270,
     "title": "ビートリンクス 海外版 メタルファイトベイブレード BEYBLADE",
     "price_history": [
       {
@@ -886,6 +894,10 @@
       {
         "price": 6400,
         "timestamp": 1794099390
+      },
+      {
+        "price": 5900,
+        "timestamp": 1797855974
       }
     ]
   },
@@ -931,7 +943,7 @@
   },
   "m87529189055": {
     "status": "on_sale",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "price": 10000,
     "condition": "📦 Excellent",
     "shipping": "📦 Buyer Pays",
@@ -998,8 +1010,8 @@
     ]
   },
   "m12379050512": {
-    "status": "on_sale",
-    "last_checked": 1794404499,
+    "status": "sold",
+    "last_checked": 1797855974,
     "price": 2500,
     "condition": "📦 Excellent",
     "shipping": "📦 Buyer Pays",
@@ -1079,7 +1091,7 @@
   },
   "m62374073246": {
     "status": "on_sale",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "price": 1800,
     "condition": "🆕 Brand New/Unused",
     "shipping": "📦 Buyer Pays",
@@ -1097,7 +1109,7 @@
   },
   "m47919650395": {
     "status": "on_sale",
-    "last_checked": 1797854769,
+    "last_checked": 1797855974,
     "price": 2900,
     "condition": "🆕 Brand New/Unused",
     "shipping": "📦 Buyer Pays",
@@ -1163,7 +1175,7 @@
   },
   "m25005434789": {
     "status": "on_sale",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "price": 1800,
     "condition": "🆕 Brand New/Unused",
     "shipping": "📦 Buyer Pays",
@@ -1224,8 +1236,8 @@
     ]
   },
   "m18007842311": {
-    "status": "on_sale",
-    "last_checked": 1794404499,
+    "status": "sold",
+    "last_checked": 1797855974,
     "price": 6800,
     "title": "メタルファイトベイブレード",
     "condition": "📦 Excellent",
@@ -1549,7 +1561,7 @@
   },
   "m12208978899": {
     "status": "on_sale",
-    "last_checked": 1797854769,
+    "last_checked": 1797855974,
     "price": 1111,
     "title": "ビッグバンペガシス F:D BB-105 メタルファイトベイブレード",
     "condition": "📦 Very Good",
@@ -1766,7 +1778,7 @@
   "m70897386215": {
     "status": "on_sale",
     "price": 7600,
-    "last_checked": 1797854769,
+    "last_checked": 1797855974,
     "title": "メタルファイト ベイブレード グラビティペルセウスBLACK＆WHITE",
     "condition": "⚠️ Junk/Poor",
     "shipping": "📦 Buyer Pays",
@@ -1873,8 +1885,8 @@
   },
   "m71388161678": {
     "status": "on_sale",
-    "last_checked": 1794404499,
-    "price": 2500,
+    "last_checked": 1797855974,
+    "price": 2100,
     "title": "ベイブレード　メタルファイト　 3セグランチャーグリップ ベイランチャーL",
     "condition": "📦 Very Good",
     "shipping": "📦 Buyer Pays",
@@ -1950,6 +1962,10 @@
       {
         "price": 2500,
         "timestamp": 1794051116
+      },
+      {
+        "price": 2100,
+        "timestamp": 1797855974
       }
     ]
   },
@@ -2049,7 +2065,7 @@
   },
   "m30583639868": {
     "status": "on_sale",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "price": 12222,
     "title": "メタルファイトベイブレード　メタルウィール34個",
     "condition": "⚠️ Junk/Poor",
@@ -2068,7 +2084,7 @@
   "m71457532725": {
     "status": "on_sale",
     "price": 1980,
-    "last_checked": 1797854769,
+    "last_checked": 1797855974,
     "title": "メタルファイトベイブレード　エルドラゴデストロイ",
     "condition": "📦 Excellent",
     "shipping": "📦 Buyer Pays",
@@ -2090,7 +2106,7 @@
   "m53188124996": {
     "status": "on_sale",
     "price": 3980,
-    "last_checked": 1797854769,
+    "last_checked": 1797855974,
     "title": "ビッグバンペガシス&ファントムオリオン スーパーコントロールベイブレード",
     "condition": "📦 Fair",
     "shipping": "📦 Buyer Pays",
@@ -2107,8 +2123,8 @@
   },
   "m51116857436": {
     "status": "on_sale",
-    "last_checked": 1794404499,
-    "price": 1200,
+    "last_checked": 1797855974,
+    "price": 1000,
     "title": "ベイブレード 本体 メタルファイト",
     "condition": "📦 Excellent",
     "shipping": "📦 Buyer Pays",
@@ -2128,13 +2144,17 @@
       {
         "price": 1200,
         "timestamp": 1792634535
+      },
+      {
+        "price": 1000,
+        "timestamp": 1797855974
       }
     ]
   },
   "m76413389606": {
     "status": "on_sale",
-    "price": 9300,
-    "last_checked": 1794404499,
+    "price": 8700,
+    "last_checked": 1797855974,
     "title": "ポイズンサーペント メタルファイトベイブレード BEYBLADE",
     "condition": "🆕 Brand New/Unused",
     "shipping": "📦 Buyer Pays",
@@ -2198,13 +2218,17 @@
       {
         "price": 9300,
         "timestamp": 1794017800
+      },
+      {
+        "price": 8700,
+        "timestamp": 1797855974
       }
     ]
   },
   "m78939443041": {
     "status": "on_sale",
-    "last_checked": 1794404499,
-    "price": 810,
+    "last_checked": 1797855974,
+    "price": 800,
     "title": "メタルファイトベイブレード　アクアリオ 105F",
     "condition": "📦 Very Good",
     "shipping": "📦 Buyer Pays",
@@ -2236,6 +2260,10 @@
       {
         "price": 810,
         "timestamp": 1792293076
+      },
+      {
+        "price": 800,
+        "timestamp": 1797855974
       }
     ]
   },
@@ -2263,8 +2291,8 @@
   },
   "m63328594082": {
     "status": "on_sale",
-    "price": 119800,
-    "last_checked": 1794404499,
+    "price": 103980,
+    "last_checked": 1797855974,
     "title": "メタルファイトベイブレード 大量セット　まとめ売り",
     "condition": "📦 Excellent",
     "shipping": "📦 Buyer Pays",
@@ -2296,6 +2324,10 @@
       {
         "price": 119800,
         "timestamp": 1792816902
+      },
+      {
+        "price": 103980,
+        "timestamp": 1797855974
       }
     ]
   },
@@ -2393,7 +2425,7 @@
   },
   "m13309141227": {
     "status": "on_sale",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "price": 2800,
     "title": "メタルファイトベイブレード　ポイズンギラフS130MB デッキケース",
     "condition": "📦 Fair",
@@ -2625,7 +2657,7 @@
   },
   "m88437215197": {
     "status": "on_sale",
-    "last_checked": 1797854769,
+    "last_checked": 1797855974,
     "price": 4222,
     "condition": "📦 Fair",
     "shipping": "📦 Buyer Pays",
@@ -2655,8 +2687,8 @@
   },
   "m50997653347": {
     "status": "on_sale",
-    "last_checked": 1794404499,
-    "price": 2100,
+    "last_checked": 1797855974,
+    "price": 1800,
     "title": "メタルファイトベイブレード　クリアウィール　ブルセット",
     "condition": "🆕 Brand New/Unused",
     "shipping": "📦 Buyer Pays",
@@ -2672,12 +2704,16 @@
       {
         "price": 2100,
         "timestamp": 1791579986
+      },
+      {
+        "price": 1800,
+        "timestamp": 1797855974
       }
     ]
   },
   "m67476479431": {
     "status": "on_sale",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "price": 15500,
     "title": "任天堂DSメタルファイトベイブレード 爆誕サイバーペガシス100HF",
     "condition": "📦 Excellent",
@@ -2703,8 +2739,8 @@
   },
   "m18666650360": {
     "status": "on_sale",
-    "last_checked": 1794404499,
-    "price": 2000,
+    "last_checked": 1797855974,
+    "price": 1000,
     "title": "希少メタルファイトベイブレード ロックリブラ145WD",
     "condition": "📦 Very Good",
     "shipping": "📦 Buyer Pays",
@@ -2728,6 +2764,10 @@
       {
         "price": 2000,
         "timestamp": 1793530586
+      },
+      {
+        "price": 1000,
+        "timestamp": 1797855974
       }
     ]
   },
@@ -2855,8 +2895,8 @@
   },
   "m53827385531": {
     "status": "on_sale",
-    "last_checked": 1794404499,
-    "price": 5800,
+    "last_checked": 1797855974,
+    "price": 5300,
     "title": "シノビサラマンダ ベイ メタルファイトベイブレード 4D ゼロジー",
     "condition": "🆕 Brand New/Unused",
     "shipping": "📦 Buyer Pays",
@@ -2908,6 +2948,10 @@
       {
         "price": 5800,
         "timestamp": 1794103336
+      },
+      {
+        "price": 5300,
+        "timestamp": 1797855974
       }
     ]
   },
@@ -3251,7 +3295,7 @@
   },
   "m55883114647": {
     "status": "on_sale",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "price": 11111,
     "title": "【激レア】メタルファイトベイブレード サラマンダイフレイド 限定カラー",
     "condition": "📦 Very Good",
@@ -3269,7 +3313,7 @@
   },
   "m59903699221": {
     "status": "on_sale",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "price": 1998,
     "title": "ベイブレードBBG20バンディッドゴレイムDF145BS ステッカー未使用正規品",
     "condition": "🆕 Brand New/Unused",
@@ -3287,7 +3331,7 @@
   },
   "m20335814111": {
     "status": "on_sale",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "price": 47779,
     "title": "メタルファイトベイブレード ランチャー まとめ販売",
     "condition": "📦 Very Good",
@@ -3305,7 +3349,7 @@
   },
   "m90947545498": {
     "status": "on_sale",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "price": 422,
     "title": "ベイブレード メタルファイト BURN WHEEL",
     "condition": "📦 Fair",
@@ -3339,8 +3383,8 @@
   },
   "m69129949130": {
     "status": "on_sale",
-    "last_checked": 1794404499,
-    "price": 2444,
+    "last_checked": 1797855974,
+    "price": 2730,
     "title": "【希少】メタルファイトベイブレード 引退品2つセット",
     "condition": "⚠️ Junk/Poor",
     "shipping": "📦 Buyer Pays",
@@ -3356,13 +3400,17 @@
       {
         "price": 2444,
         "timestamp": 1791279711
+      },
+      {
+        "price": 2730,
+        "timestamp": 1797855974
       }
     ]
   },
   "m73730260716": {
     "status": "on_sale",
-    "price": 1000,
-    "last_checked": 1794404499,
+    "price": 900,
+    "last_checked": 1797855974,
     "title": "ベイブレードパワーランチャーポインターステッカー 5枚セット",
     "condition": "✨ Like New",
     "shipping": "📦 Buyer Pays",
@@ -3390,13 +3438,17 @@
       {
         "price": 1000,
         "timestamp": 1791011195
+      },
+      {
+        "price": 900,
+        "timestamp": 1797855974
       }
     ]
   },
   "m26355215929": {
     "status": "on_sale",
     "price": 1699,
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "title": "メタルファイトベイブレード",
     "condition": "📦 Excellent",
     "shipping": "📦 Buyer Pays",
@@ -3413,7 +3465,7 @@
   },
   "m45595183681": {
     "status": "on_sale",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "price": 333,
     "title": "ニンテンドーDSソフト メタルファイト ベイブレード 2本セット",
     "condition": "📦 Fair",
@@ -3430,8 +3482,8 @@
     ]
   },
   "m49685270641": {
-    "status": "on_sale",
-    "last_checked": 1794404499,
+    "status": "sold",
+    "last_checked": 1797855974,
     "price": 114000,
     "title": "超大量ベイブレードＸ引退品 まとめ売りレア多数 パーツ大量ケース付",
     "condition": "📦 Very Good",
@@ -3503,7 +3555,7 @@
   },
   "m76194784574": {
     "status": "on_sale",
-    "last_checked": 1797854769,
+    "last_checked": 1797855974,
     "price": 5700,
     "title": "レイユニコルノ クリア 限定 メタルファイトベイブレード BEYBLADE",
     "condition": "🆕 Brand New/Unused",
@@ -4129,7 +4181,7 @@
   },
   "m19508688724": {
     "status": "on_sale",
-    "last_checked": 1797854769,
+    "last_checked": 1797855974,
     "price": 2900,
     "title": "サーマルラチェルタ スターター 海外版 メタルファイトベイブレード 4D ゼロジ",
     "condition": "🆕 Brand New/Unused",
@@ -4601,7 +4653,7 @@
   },
   "m12463925517": {
     "status": "on_sale",
-    "last_checked": 1797854769,
+    "last_checked": 1797855974,
     "price": 2900,
     "title": "ブル 初期型 初代 メタルファイトベイブレード 4D ゼロジー",
     "condition": "🆕 Brand New/Unused",
@@ -4649,8 +4701,8 @@
   },
   "m47247149622": {
     "status": "on_sale",
-    "price": 900,
-    "last_checked": 1794404499,
+    "price": 800,
+    "last_checked": 1797855974,
     "condition": "📦 Excellent",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
@@ -4678,6 +4730,10 @@
       {
         "price": 900,
         "timestamp": 1793620003
+      },
+      {
+        "price": 800,
+        "timestamp": 1797855974
       }
     ]
   },
@@ -5137,15 +5193,15 @@
   },
   "m15271160921": {
     "status": "on_sale",
-    "price": 6111,
+    "price": 5900,
     "title": "ベイブレード ベイランチャー　 ウラヌスグリーン　3セグランチャーグリップ",
-    "last_checked": 1794404496,
+    "last_checked": 1797855974,
     "condition": "📦 Fair",
     "shipping": "📦 Buyer Pays",
     "category": "Launcher",
-    "image": "https://static.mercdn.net/thumb/item/webp/m15271160921_1.jpg?1786229050",
+    "image": "https://static.mercdn.net/thumb/item/jpeg/m15271160921_1.jpg?1786229050",
     "url": "https://jp.mercari.com/item/m15271160921",
-    "seller_id": "942346609",
+    "seller_id": 942346609,
     "price_history": [
       {
         "price": 6566,
@@ -5166,6 +5222,10 @@
       {
         "price": 6111,
         "timestamp": 1794089504
+      },
+      {
+        "price": 5900,
+        "timestamp": 1797855974
       }
     ]
   },
@@ -6031,7 +6091,7 @@
     "status": "on_sale",
     "price": 4400,
     "title": "メタルファイト ベイブレード バサルトホロギウム145WD",
-    "last_checked": 1797854769,
+    "last_checked": 1797855974,
     "condition": "✨ Like New",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
@@ -6289,7 +6349,7 @@
     "status": "on_sale",
     "price": 4600,
     "title": "パイレーツキラーケン　メタルファイトベイブレード",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "condition": "📦 Very Good",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
@@ -6855,9 +6915,9 @@
   },
   "m42711780068": {
     "status": "on_sale",
-    "price": 600,
+    "price": 550,
     "title": "サーマルラチェルタ　メタルファイトベイブレード",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "condition": "📦 Fair",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
@@ -6900,6 +6960,10 @@
       {
         "price": 600,
         "timestamp": 1793663504
+      },
+      {
+        "price": 550,
+        "timestamp": 1797855974
       }
     ]
   },
@@ -7249,7 +7313,7 @@
     "status": "on_sale",
     "price": 2300,
     "title": "ベイブレード　スーパーコントロール まとめ売り",
-    "last_checked": 1797854769,
+    "last_checked": 1797855974,
     "condition": "📦 Very Good",
     "shipping": "📦 Buyer Pays",
     "category": "Bulk Lot",
@@ -7521,7 +7585,7 @@
     "status": "on_sale",
     "price": 1800,
     "title": "「メタルファイト ベイブレード」",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "condition": "📦 Very Good",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
@@ -7565,7 +7629,7 @@
     "status": "on_sale",
     "price": 1649,
     "title": "ベイブレード ランチャー・ツールセット",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "condition": "✨ Like New",
     "shipping": "📦 Buyer Pays",
     "category": "Bulk Lot",
@@ -7585,9 +7649,9 @@
   },
   "m72007588649": {
     "status": "on_sale",
-    "price": 34400,
+    "price": 34200,
     "title": "エルドラゴ　究極改造セット　まとめ売り　メタルファイトベイブレード",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "condition": "📦 Fair",
     "shipping": "📦 Buyer Pays",
     "category": "Bulk Lot",
@@ -7618,14 +7682,18 @@
       {
         "price": 34400,
         "timestamp": 1794090099
+      },
+      {
+        "price": 34200,
+        "timestamp": 1797855974
       }
     ]
   },
   "m25780576368": {
     "status": "on_sale",
-    "price": 1000,
+    "price": 900,
     "title": "ギャラクシーペガシスW105R2F フェイスシール メタルファイトベイブレード",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "condition": "📦 Very Good",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
@@ -7652,14 +7720,18 @@
       {
         "price": 1000,
         "timestamp": 1792759655
+      },
+      {
+        "price": 900,
+        "timestamp": 1797855974
       }
     ]
   },
   "m29995115401": {
     "status": "on_sale",
-    "price": 1000,
+    "price": 900,
     "title": "マーキュリーアヌビウス 85XF ブレイブVer. フェイスシール",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "condition": "📦 Very Good",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
@@ -7686,14 +7758,18 @@
       {
         "price": 1000,
         "timestamp": 1792759655
+      },
+      {
+        "price": 900,
+        "timestamp": 1797855974
       }
     ]
   },
   "m61692097834": {
     "status": "on_sale",
-    "price": 1000,
+    "price": 900,
     "title": "エルドラゴデストロイF:S フェイスシール メタルファイトベイブレード",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "condition": "📦 Excellent",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
@@ -7736,6 +7812,10 @@
       {
         "price": 1000,
         "timestamp": 1793710594
+      },
+      {
+        "price": 900,
+        "timestamp": 1797855974
       }
     ]
   },
@@ -7871,7 +7951,7 @@
     "status": "on_sale",
     "price": 3090,
     "title": "希少、未開封　TAITO ミニベイブレード　ストラップ Vol.3 フレイムブル",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "condition": "🆕 Brand New/Unused",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
@@ -7889,7 +7969,7 @@
     "status": "on_sale",
     "price": 4999,
     "title": "メタルファイトベイブレード ランダムブースター ビートリンクスTH170WD",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "condition": "📦 Excellent",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
@@ -7907,7 +7987,7 @@
     "status": "on_sale",
     "price": 2000,
     "title": "ソルブレイズ　メタルファイトベイブレード",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "condition": "📦 Very Good",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
@@ -7929,7 +8009,7 @@
     "status": "on_sale",
     "price": 5000,
     "title": "ファントムオリオン　メタルファイトベイブレード",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "condition": "📦 Excellent",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
@@ -7944,10 +8024,10 @@
     ]
   },
   "m49133877265": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 12400,
     "title": "ビッグバンペガシスF:D （限定カラー) メタルファイトベイブレード　dxセット",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "condition": "📦 Fair",
     "shipping": "📦 Buyer Pays",
     "category": "Bulk Lot",
@@ -7982,10 +8062,10 @@
     ]
   },
   "m30730409278": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 14400,
     "title": "ベイブレード　ランダムブースターVol.6 まとめ売り　キラービフォール　2",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "condition": "📦 Fair",
     "shipping": "📦 Buyer Pays",
     "category": "Bulk Lot",
@@ -8021,9 +8101,9 @@
   },
   "m73205841207": {
     "status": "on_sale",
-    "price": 11400,
+    "price": 11200,
     "title": "メタルファイト ベイブレード 6種 まとめ売り　4",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "condition": "📦 Fair",
     "shipping": "📦 Buyer Pays",
     "category": "Bulk Lot",
@@ -8054,6 +8134,10 @@
       {
         "price": 11400,
         "timestamp": 1794090099
+      },
+      {
+        "price": 11200,
+        "timestamp": 1797855974
       }
     ]
   },
@@ -8061,7 +8145,7 @@
     "status": "on_sale",
     "price": 499,
     "title": "ベイブレードx 　メタルファイトベイブレード　アクリルキーホルダー",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "condition": "🆕 Brand New/Unused",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
@@ -8079,7 +8163,7 @@
     "status": "on_sale",
     "price": 1980,
     "title": "メタルファイトベイブレード◎ベイブレードシューター２◎未開封",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "condition": "🆕 Brand New/Unused",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
@@ -8095,9 +8179,9 @@
   },
   "m66928037409": {
     "status": "on_sale",
-    "price": 8900,
+    "price": 8000,
     "title": "メタルファイト ベイブレード　ステッカー",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "condition": "📦 Very Good",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
@@ -8124,6 +8208,10 @@
       {
         "price": 8900,
         "timestamp": 1793889701
+      },
+      {
+        "price": 8000,
+        "timestamp": 1797855974
       }
     ]
   },
@@ -8161,7 +8249,7 @@
     "status": "on_sale",
     "price": 599,
     "title": "ニンテンドーDSソフト メタルファイト ベイブレード 2本セット",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "condition": "📦 Excellent",
     "shipping": "📦 Buyer Pays",
     "category": "Bulk Lot",
@@ -8199,9 +8287,9 @@
   },
   "m96147183342": {
     "status": "on_sale",
-    "price": 1950,
+    "price": 1250,
     "title": "メタルファイト ベイブレード フレイムリブラ T125ES",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "condition": "📦 Very Good",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
@@ -8212,14 +8300,18 @@
       {
         "price": 1950,
         "timestamp": 1788075088
+      },
+      {
+        "price": 1250,
+        "timestamp": 1797855974
       }
     ]
   },
   "m12077772637": {
     "status": "on_sale",
-    "price": 2700,
+    "price": 2000,
     "title": "初代 メタルファイト ベイブレード ブースターペガシス、レオーネ",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "condition": "📦 Fair",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
@@ -8230,6 +8322,10 @@
       {
         "price": 2700,
         "timestamp": 1788075088
+      },
+      {
+        "price": 2000,
+        "timestamp": 1797855974
       }
     ]
   },
@@ -8237,7 +8333,7 @@
     "status": "on_sale",
     "price": 949,
     "title": "メタルファイト ベイブレード ギャラクシーペガシスW105R2F",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "condition": "📦 Fair",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
@@ -8259,7 +8355,7 @@
     "status": "on_sale",
     "price": 1349,
     "title": "メタルファイト ベイブレード ディバインキメラTR145FB",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "condition": "📦 Fair",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
@@ -8283,9 +8379,9 @@
   },
   "m65424917100": {
     "status": "on_sale",
-    "price": 1800,
+    "price": 1350,
     "title": "メタルファイト ベイブレード ロックオルソ",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "condition": "📦 Very Good",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
@@ -8296,14 +8392,18 @@
       {
         "price": 1800,
         "timestamp": 1788074469
+      },
+      {
+        "price": 1350,
+        "timestamp": 1797855974
       }
     ]
   },
   "m21838432984": {
     "status": "on_sale",
-    "price": 1900,
+    "price": 980,
     "title": "メタルファイト ベイブレード ダークキャンサー CH120SF",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "condition": "📦 Very Good",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
@@ -8314,6 +8414,10 @@
       {
         "price": 1900,
         "timestamp": 1788075348
+      },
+      {
+        "price": 980,
+        "timestamp": 1797855974
       }
     ]
   },
@@ -8321,7 +8425,7 @@
     "status": "on_sale",
     "price": 1700,
     "title": "メタルファイト ベイブレード サーマルラチェルタ",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "condition": "📦 Very Good",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
@@ -8343,7 +8447,7 @@
     "status": "on_sale",
     "price": 888,
     "title": "ストームペガシス100RF スターダストVer. レイヤーのみ",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "condition": "📦 Very Good",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
@@ -8365,7 +8469,7 @@
     "status": "on_sale",
     "price": 3500,
     "title": "メタルファイトベイブレード　レイギル100RSF 新品未開封",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "condition": "🆕 Brand New/Unused",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
@@ -8383,7 +8487,7 @@
     "status": "on_sale",
     "price": 3999,
     "title": "メタルファイト ベイブレード まとめ売り 本体6個＋パーツ多数 当時物",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "condition": "📦 Very Good",
     "shipping": "📦 Buyer Pays",
     "category": "Bulk Lot",
@@ -8413,7 +8517,7 @@
     "status": "on_sale",
     "price": 20000,
     "title": "新品未開封　スーパーコントロールベイブレード専用スタジアム",
-    "last_checked": 1797854769,
+    "last_checked": 1797855974,
     "condition": "🆕 Brand New/Unused",
     "shipping": "📦 Buyer Pays",
     "category": "Stadium",
@@ -8439,7 +8543,7 @@
     "status": "on_sale",
     "price": 1600,
     "title": "ダークブルH145SD　メタルファイトベイブレード　日本国内正規品",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "condition": "📦 Excellent",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
@@ -8457,7 +8561,7 @@
     "status": "on_sale",
     "price": 1999,
     "title": "ベイブレード Libra",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "condition": "📦 Very Good",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
@@ -8479,7 +8583,7 @@
     "status": "on_sale",
     "price": 1666,
     "title": "ベイブレード メタルファイト ペガシス",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "condition": "📦 Very Good",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
@@ -9597,7 +9701,7 @@
     "status": "on_sale",
     "price": 49200,
     "title": "メタルファイトベイブレード 計240点 引退品 BEYBRADE まとめ",
-    "last_checked": 1797854769,
+    "last_checked": 1797855974,
     "condition": "📦 Excellent",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
@@ -11001,7 +11105,7 @@
     "status": "on_sale",
     "price": 6111,
     "title": "ベイブレード WBBA限定ウィングペガシス S130RB 世界大会記念モデル﻿",
-    "last_checked": 1797854769,
+    "last_checked": 1797855974,
     "condition": "📦 Very Good",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
@@ -12131,7 +12235,7 @@
     "status": "on_sale",
     "price": 600,
     "title": "メタルファイトベイブレード 本体",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "condition": "📦 Fair",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
@@ -12169,7 +12273,7 @@
     "status": "on_sale",
     "price": 980,
     "title": "メタルファイト ベイブレード 頂上決戦！ビッグバン・ブレーダーズ 2本セット",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "condition": "📦 Excellent",
     "shipping": "📦 Buyer Pays",
     "category": "Bulk Lot",
@@ -12269,7 +12373,7 @@
     "status": "on_sale",
     "price": 700,
     "title": "メタルファイト ベイブレード ガチンコスタジアム",
-    "last_checked": 1794404499,
+    "last_checked": 1797855974,
     "condition": "📦 Excellent",
     "shipping": "📦 Buyer Pays",
     "category": "Stadium",
@@ -12427,7 +12531,7 @@
         "timestamp": 1788099362
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m63154590286": {
     "status": "on_sale",
@@ -12445,7 +12549,7 @@
         "timestamp": 1788101159
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m25564874594": {
     "status": "on_sale",
@@ -12665,7 +12769,7 @@
         "timestamp": 1788165958
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m41978285565": {
     "status": "on_sale",
@@ -12683,7 +12787,7 @@
         "timestamp": 1788174094
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m41093187839": {
     "status": "on_sale",
@@ -12701,11 +12805,11 @@
         "timestamp": 1788182157
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m74341770200": {
     "status": "on_sale",
-    "price": 2680,
+    "price": 2180,
     "title": "メタルファイトベイブレード ストームアクアリオ メタルフェイス2個付き 【希少】",
     "condition": "📦 Very Good",
     "shipping": "📦 Buyer Pays",
@@ -12789,13 +12893,17 @@
       {
         "price": 2680,
         "timestamp": 1793972294
+      },
+      {
+        "price": 2180,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m48559365362": {
     "status": "on_sale",
-    "price": 3500,
+    "price": 3000,
     "title": "メタルファイト ベイブレード メテオエルドラゴ",
     "condition": "📦 Fair",
     "shipping": "📦 Buyer Pays",
@@ -12819,9 +12927,13 @@
       {
         "price": 3500,
         "timestamp": 1793914318
+      },
+      {
+        "price": 3000,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m71221166425": {
     "status": "on_sale",
@@ -12858,15 +12970,15 @@
     "last_checked": 1795884224
   },
   "m99374945914": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 3000,
     "title": "プロトタイプネメシス　メタルファイトベイブレード　3",
     "condition": "📦 Fair",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
-    "image": "https://static.mercdn.net/thumb/item/webp/m99374945914_1.jpg?1788241453",
+    "image": "https://static.mercdn.net/thumb/item/jpeg/m99374945914_1.jpg?1788241453",
     "url": "https://jp.mercari.com/item/m99374945914",
-    "seller_id": "942346609",
+    "seller_id": 942346609,
     "price_history": [
       {
         "price": 3333,
@@ -12885,18 +12997,18 @@
         "timestamp": 1794089504
       }
     ],
-    "last_checked": 1794404496
+    "last_checked": 1797855974
   },
   "m83816143652": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 3200,
     "title": "ベイブレードスーパーデッキ ペガシス リブラ バーンキャンサー　メタルファイト4",
     "condition": "📦 Fair",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
-    "image": "https://static.mercdn.net/thumb/item/webp/m83816143652_1.jpg?1788241445",
+    "image": "https://static.mercdn.net/thumb/item/jpeg/m83816143652_1.jpg?1788241445",
     "url": "https://jp.mercari.com/item/m83816143652",
-    "seller_id": "942346609",
+    "seller_id": 942346609,
     "price_history": [
       {
         "price": 3500,
@@ -12915,7 +13027,7 @@
         "timestamp": 1794089189
       }
     ],
-    "last_checked": 1794404496
+    "last_checked": 1797855974
   },
   "m74795247664": {
     "status": "on_sale",
@@ -13179,7 +13291,7 @@
   },
   "m75431832769": {
     "status": "on_sale",
-    "price": 33000,
+    "price": 28000,
     "title": "メタルファイト ベイブレード 27個まとめ売り 収納ケース付き",
     "condition": "📦 Excellent",
     "shipping": "📦 Buyer Pays",
@@ -13195,9 +13307,13 @@
       {
         "price": 33000,
         "timestamp": 1794061910
+      },
+      {
+        "price": 28000,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m44908998955": {
     "status": "on_sale",
@@ -13313,7 +13429,7 @@
         "timestamp": 1793451996
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m14998927199": {
     "status": "on_sale",
@@ -13375,7 +13491,7 @@
         "timestamp": 1788411055
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m52568958648": {
     "status": "on_sale",
@@ -14117,7 +14233,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m51429999558": {
     "status": "on_sale",
@@ -14321,7 +14437,7 @@
         "timestamp": 1791676944
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m84500780679": {
     "status": "on_sale",
@@ -14354,7 +14470,7 @@
     "last_checked": 1794404499
   },
   "m21522820817": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 12500,
     "title": "メタルファイト ベイブレード アニメ10周年記念セット",
     "condition": "✨ Like New",
@@ -14373,7 +14489,7 @@
         "timestamp": 1789392348
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m69145268637": {
     "status": "on_sale",
@@ -14391,10 +14507,10 @@
         "timestamp": 1788620746
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m75214199295": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 2333,
     "title": "タカラトミー メタルファイト ベイブレード BB-06 ブル 145S",
     "condition": "🆕 Brand New/Unused",
@@ -14417,7 +14533,7 @@
         "timestamp": 1790862695
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m32279758572": {
     "status": "on_sale",
@@ -14455,7 +14571,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m98792568277": {
     "status": "on_sale",
@@ -14481,7 +14597,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m39488007859": {
     "status": "on_sale",
@@ -14859,7 +14975,7 @@
   },
   "m31901007731": {
     "status": "on_sale",
-    "price": 500,
+    "price": 470,
     "title": "DS ニンテンドーDS メタルファイト ベイブレード 爆神スサノオ襲来! ゲーム",
     "condition": "📦 Fair",
     "shipping": "📦 Buyer Pays",
@@ -14887,9 +15003,13 @@
       {
         "price": 500,
         "timestamp": 1794212785
+      },
+      {
+        "price": 470,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m16010815497": {
     "status": "on_sale",
@@ -14907,7 +15027,7 @@
         "timestamp": 1788783660
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m58096787123": {
     "status": "on_sale",
@@ -14951,7 +15071,7 @@
         "timestamp": 1788849077
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m76970300746": {
     "status": "on_sale",
@@ -14969,7 +15089,7 @@
         "timestamp": 1788851758
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m82259471137": {
     "status": "on_sale",
@@ -14987,7 +15107,7 @@
         "timestamp": 1788856279
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m28210444204": {
     "status": "on_sale",
@@ -15005,7 +15125,7 @@
         "timestamp": 1788856279
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m50175017824": {
     "status": "on_sale",
@@ -15023,7 +15143,7 @@
         "timestamp": 1788888068
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m65393482037": {
     "status": "on_sale",
@@ -15063,7 +15183,7 @@
   },
   "m59791732674": {
     "status": "on_sale",
-    "price": 26999,
+    "price": 25999,
     "title": "新品未開封★限定★ベイブレード25周年記念セット★BEYBLADEX★",
     "condition": "🆕 Brand New/Unused",
     "shipping": "📦 Buyer Pays",
@@ -15075,9 +15195,13 @@
       {
         "price": 26999,
         "timestamp": 1788916856
+      },
+      {
+        "price": 25999,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m97869076569": {
     "status": "on_sale",
@@ -15117,7 +15241,7 @@
         "timestamp": 1788924056
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m60075754997": {
     "status": "on_sale",
@@ -16423,7 +16547,7 @@
         "timestamp": 1789131952
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m24209133819": {
     "status": "on_sale",
@@ -16669,7 +16793,7 @@
   },
   "m30341004135": {
     "status": "on_sale",
-    "price": 1300,
+    "price": 1200,
     "title": "メタルファイト ベイブレード ライトニングエルドラゴ",
     "condition": "📦 Very Good",
     "shipping": "📦 Buyer Pays",
@@ -16689,9 +16813,13 @@
       {
         "price": 1300,
         "timestamp": 1793262722
+      },
+      {
+        "price": 1200,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m48455072676": {
     "status": "on_sale",
@@ -16833,7 +16961,7 @@
         "timestamp": 1789272340
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m36896053513": {
     "status": "on_sale",
@@ -17067,7 +17195,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m42995435075": {
     "status": "on_sale",
@@ -17113,7 +17241,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m88270214236": {
     "status": "on_sale",
@@ -18205,7 +18333,7 @@
         "timestamp": 1789546265
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m43766487621": {
     "status": "on_sale",
@@ -18403,7 +18531,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m91221950301": {
     "status": "on_sale",
@@ -18727,7 +18855,7 @@
         "timestamp": 1791034335
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m80601811594": {
     "status": "on_sale",
@@ -19019,7 +19147,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m87138035664": {
     "status": "on_sale",
@@ -19352,7 +19480,7 @@
     "last_checked": 1797854769
   },
   "m75304676292": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 5800,
     "title": "メタルファイトベイブレード ロックアリエス ED145D 【内袋未開封】",
     "condition": "🆕 Brand New/Unused",
@@ -19375,7 +19503,7 @@
         "timestamp": 1794019304
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m39222359890": {
     "status": "on_sale",
@@ -19401,10 +19529,10 @@
         "timestamp": 1793157988
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m83030910882": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 4111,
     "title": "BB-86 アタック&ディフェンスデッキ付属ベイ　メタルファイトベイブレード",
     "condition": "📦 Fair",
@@ -19435,7 +19563,7 @@
         "timestamp": 1794090716
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m35721202074": {
     "status": "on_sale",
@@ -20965,7 +21093,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769,
+    "last_checked": 1797855974,
     "availability": "⚠️ Only 1 left",
     "stock_qty": 1
   },
@@ -21437,7 +21565,7 @@
   },
   "m92575586609": {
     "status": "on_sale",
-    "price": 6500,
+    "price": 5000,
     "title": "【新品】フレイムリブラ　2個セット　シューター付きメタルファイトベイブレード",
     "condition": "🆕 Brand New/Unused",
     "shipping": "📦 Buyer Pays",
@@ -21457,9 +21585,13 @@
       {
         "price": 6500,
         "timestamp": 1794116192
+      },
+      {
+        "price": 5000,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m75075294006": {
     "status": "on_sale",
@@ -21564,9 +21696,9 @@
     "condition": "📦 Excellent",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
-    "image": "https://static.mercdn.net/thumb/item/webp/m30165466177_1.jpg?1790078739",
+    "image": "https://static.mercdn.net/thumb/item/jpeg/m30165466177_1.jpg?1790078739",
     "url": "https://jp.mercari.com/item/m30165466177",
-    "seller_id": "269872171",
+    "seller_id": 269872171,
     "price_history": [
       {
         "price": 1000,
@@ -21577,7 +21709,7 @@
         "timestamp": 1794100612
       }
     ],
-    "last_checked": 1794404496
+    "last_checked": 1797855974
   },
   "m33105863565": {
     "status": "sold",
@@ -21791,7 +21923,7 @@
   },
   "m34744020233": {
     "status": "on_sale",
-    "price": 1399,
+    "price": 1299,
     "title": "ダークヴォルフDF145FS クリアーVer. メタルファイトベイブレード",
     "condition": "📦 Very Good",
     "shipping": "📦 Buyer Pays",
@@ -21803,9 +21935,13 @@
       {
         "price": 1399,
         "timestamp": 1790130702
+      },
+      {
+        "price": 1299,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m70684489495": {
     "status": "on_sale",
@@ -21823,11 +21959,11 @@
         "timestamp": 1790130702
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m67376334823": {
     "status": "on_sale",
-    "price": 1099,
+    "price": 999,
     "title": "ストームアクイラ145HF メタルファイトベイブレード",
     "condition": "📦 Very Good",
     "shipping": "📦 Buyer Pays",
@@ -21839,13 +21975,17 @@
       {
         "price": 1099,
         "timestamp": 1790130702
+      },
+      {
+        "price": 999,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m35189640680": {
     "status": "on_sale",
-    "price": 1099,
+    "price": 999,
     "title": "メタルファイトベイブレード ランダムブースターVol.4 ストームリブラ145S",
     "condition": "📦 Very Good",
     "shipping": "📦 Buyer Pays",
@@ -21857,13 +21997,17 @@
       {
         "price": 1099,
         "timestamp": 1790130702
+      },
+      {
+        "price": 999,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m99874850448": {
     "status": "on_sale",
-    "price": 1099,
+    "price": 999,
     "title": "② メタルファイトベイブレード ストームアクアリオM145Q",
     "condition": "📦 Very Good",
     "shipping": "📦 Buyer Pays",
@@ -21875,13 +22019,17 @@
       {
         "price": 1099,
         "timestamp": 1790130702
+      },
+      {
+        "price": 999,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m86843919755": {
     "status": "on_sale",
-    "price": 1799,
+    "price": 1699,
     "title": "メタルファイトベイブレード ストームサーペントT125HF",
     "condition": "📦 Very Good",
     "shipping": "📦 Buyer Pays",
@@ -21893,13 +22041,17 @@
       {
         "price": 1799,
         "timestamp": 1790130702
+      },
+      {
+        "price": 1699,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m48534894958": {
     "status": "on_sale",
-    "price": 1299,
+    "price": 1199,
     "title": "メタルファイトベイブレード バーンユニコルノSW145JB",
     "condition": "📦 Very Good",
     "shipping": "📦 Buyer Pays",
@@ -21911,9 +22063,13 @@
       {
         "price": 1299,
         "timestamp": 1790130702
+      },
+      {
+        "price": 1199,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m91452961856": {
     "status": "on_sale",
@@ -21947,7 +22103,7 @@
   },
   "m27361780078": {
     "status": "on_sale",
-    "price": 1899,
+    "price": 1799,
     "title": "メタルファイトベイブレード 初代 エルドラゴ105F",
     "condition": "📦 Fair",
     "shipping": "📦 Buyer Pays",
@@ -21959,12 +22115,16 @@
       {
         "price": 1899,
         "timestamp": 1790132517
+      },
+      {
+        "price": 1799,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m99400033231": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 6666,
     "title": "メタルファイト ベイブレード まとめ",
     "condition": "📦 Fair",
@@ -22059,7 +22219,7 @@
         "timestamp": 1793969811
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m52247116504": {
     "status": "on_sale",
@@ -22119,7 +22279,7 @@
         "timestamp": 1790139366
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m60157572197": {
     "status": "on_sale",
@@ -22137,7 +22297,7 @@
         "timestamp": 1790145679
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m14862071020": {
     "status": "on_sale",
@@ -22155,7 +22315,7 @@
         "timestamp": 1790155301
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m65704209247": {
     "status": "on_sale",
@@ -22199,7 +22359,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m59223560061": {
     "status": "on_sale",
@@ -22463,14 +22623,14 @@
   },
   "m28343319980": {
     "status": "on_sale",
-    "price": 5100,
+    "price": 4300,
     "title": "タカラトミー メタルファイト ベイブレード BB-02 サジタリオ145S",
     "condition": "📦 Excellent",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
-    "image": "https://static.mercdn.net/thumb/item/webp/m28343319980_1.jpg?1790197004",
+    "image": "https://static.mercdn.net/thumb/item/jpeg/m28343319980_1.jpg?1790197004",
     "url": "https://jp.mercari.com/item/m28343319980",
-    "seller_id": "431956483",
+    "seller_id": 431956483,
     "price_history": [
       {
         "price": 7000,
@@ -22519,9 +22679,13 @@
       {
         "price": 5100,
         "timestamp": 1794206501
+      },
+      {
+        "price": 4300,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404496
+    "last_checked": 1797855974
   },
   "m73115739378": {
     "status": "on_sale",
@@ -22793,7 +22957,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m16384605318": {
     "status": "on_sale",
@@ -22902,7 +23066,7 @@
     "last_checked": 1794416153
   },
   "m33843294509": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 1100,
     "title": "タカラトミー メタルファイト ベイブレード BB-34 ライトランチャー",
     "condition": "📦 Excellent",
@@ -22961,7 +23125,7 @@
         "timestamp": 1794207987
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m43440058968": {
     "status": "on_sale",
@@ -23879,7 +24043,7 @@
   },
   "m89797018879": {
     "status": "on_sale",
-    "price": 1599,
+    "price": 899,
     "title": "メタルファイトベイブレード BB-04レオーネ145Dアンティーク燻し加工",
     "condition": "🆕 Brand New/Unused",
     "shipping": "📦 Buyer Pays",
@@ -23955,9 +24119,13 @@
       {
         "price": 1599,
         "timestamp": 1793892306
+      },
+      {
+        "price": 899,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m96363700272": {
     "status": "on_sale",
@@ -24175,7 +24343,7 @@
         "timestamp": 1790430088
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m47300050328": {
     "status": "on_sale",
@@ -24193,12 +24361,12 @@
         "timestamp": 1790440567
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m92101875935": {
     "status": "on_sale",
     "price": 2500,
-    "title": "メタルファイト　ベイブレード　ヘルケルベクス カスタム",
+    "title": "メタルファイト ベイブレード ヘルケルベクス カスタム品 本体のみ",
     "condition": "📦 Very Good",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
@@ -24211,7 +24379,7 @@
         "timestamp": 1790446288
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m11450799557": {
     "status": "on_sale",
@@ -24233,7 +24401,7 @@
         "timestamp": 1791978120
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m35314440661": {
     "status": "on_sale",
@@ -24251,11 +24419,11 @@
         "timestamp": 1790458881
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m13875866917": {
     "status": "on_sale",
-    "price": 17499,
+    "price": 14699,
     "title": "【美品】スターダストペガシス ランダムブースター メタルファイトベイブレード ②",
     "condition": "✨ Like New",
     "shipping": "📦 Buyer Pays",
@@ -24363,13 +24531,17 @@
       {
         "price": 17499,
         "timestamp": 1794311637
+      },
+      {
+        "price": 14699,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m53391626583": {
     "status": "on_sale",
-    "price": 17599,
+    "price": 14899,
     "title": "【美品】スターダストペガシス メタルファイトベイブレード ①",
     "condition": "✨ Like New",
     "shipping": "📦 Buyer Pays",
@@ -24477,9 +24649,13 @@
       {
         "price": 17599,
         "timestamp": 1794311637
+      },
+      {
+        "price": 14899,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m93554523512": {
     "status": "on_sale",
@@ -24513,7 +24689,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m53574543091": {
     "status": "on_sale",
@@ -24531,7 +24707,7 @@
         "timestamp": 1790476566
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m48962492777": {
     "status": "on_sale",
@@ -24585,7 +24761,7 @@
         "timestamp": 1790481368
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m40759439240": {
     "status": "on_sale",
@@ -25071,11 +25247,11 @@
         "timestamp": 1790495767
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m60322986401": {
     "status": "on_sale",
-    "price": 46000,
+    "price": 45000,
     "title": "【入手困難】メタルファイトベイブレードまとめ売り",
     "condition": "📦 Excellent",
     "shipping": "📦 Buyer Pays",
@@ -25087,9 +25263,13 @@
       {
         "price": 46000,
         "timestamp": 1790504770
+      },
+      {
+        "price": 45000,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m85581554139": {
     "status": "on_sale",
@@ -25107,7 +25287,7 @@
         "timestamp": 1790507476
       }
     ],
-    "last_checked": 1794404499
+    "last_checked": 1797855974
   },
   "m44831205630": {
     "status": "on_sale",
@@ -25547,7 +25727,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m98651573109": {
     "status": "on_sale",
@@ -27433,7 +27613,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m22552144392": {
     "status": "on_sale",
@@ -27667,8 +27847,8 @@
   },
   "m15423126104": {
     "status": "on_sale",
-    "price": 5300,
-    "last_checked": 1794404189,
+    "price": 4750,
+    "last_checked": 1797855974,
     "title": "メタルファイト ベイブレード",
     "condition": "📦 Very Good",
     "shipping": "📦 Buyer Pays",
@@ -27748,12 +27928,16 @@
       {
         "price": 5300,
         "timestamp": 1793330209
+      },
+      {
+        "price": 4750,
+        "timestamp": 1797855974
       }
     ]
   },
   "m93449418707": {
     "status": "on_sale",
-    "last_checked": 1794404189,
+    "last_checked": 1797855974,
     "price": 3500,
     "title": "メタルファイトベイブレードデッキエントリーセット　まとめ売り",
     "condition": "📦 Excellent",
@@ -27771,7 +27955,7 @@
   },
   "m52127577942": {
     "status": "on_sale",
-    "last_checked": 1794404189,
+    "last_checked": 1797855974,
     "price": 1290,
     "title": "✨️WBBA メタルファイトベイブレード ✨️キャンサー フェイスandトラックのみ",
     "condition": "📦 Excellent",
@@ -27795,7 +27979,7 @@
     "status": "on_sale",
     "price": 2140,
     "title": "メタルファイトベイブレード ペガシス ツール付き",
-    "last_checked": 1794404189,
+    "last_checked": 1797855974,
     "condition": "📦 Very Good",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
@@ -27817,7 +28001,7 @@
     "status": "on_sale",
     "price": 1500,
     "title": "パイレーツオロジャ145D メタルファイトベイブレード",
-    "last_checked": 1794404189,
+    "last_checked": 1797855974,
     "condition": "📦 Very Good",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
@@ -27841,9 +28025,9 @@
   },
   "m84768721226": {
     "status": "on_sale",
-    "price": 2780,
+    "price": 2750,
     "title": "メタルファイト バサルトホロギウム　ベイブレード 本体 パーツ",
-    "last_checked": 1794404189,
+    "last_checked": 1797855974,
     "condition": "📦 Very Good",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
@@ -27878,6 +28062,10 @@
       {
         "price": 2780,
         "timestamp": 1792751206
+      },
+      {
+        "price": 2750,
+        "timestamp": 1797855974
       }
     ]
   },
@@ -27885,7 +28073,7 @@
     "status": "on_sale",
     "price": 10000,
     "title": "メタルファイトベイブレード ミニベイブレードストラップVol.1フルコンプ＋１",
-    "last_checked": 1794404189,
+    "last_checked": 1797855974,
     "condition": "🆕 Brand New/Unused",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
@@ -27949,7 +28137,7 @@
         "timestamp": 1793690509
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m45132407158": {
     "status": "on_sale",
@@ -28041,7 +28229,7 @@
         "timestamp": 1793106139
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m91120085049": {
     "status": "on_sale",
@@ -28059,7 +28247,7 @@
         "timestamp": 1788849077
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m89631817618": {
     "status": "on_sale",
@@ -28182,7 +28370,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "amz_B0CQ3HMP9M": {
     "status": "on_sale",
@@ -28353,7 +28541,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769,
+    "last_checked": 1797855974,
     "stock_qty": 3
   },
   "amz_B0GG8QM8YS": {
@@ -28497,7 +28685,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769,
+    "last_checked": 1797855974,
     "stock_qty": 18
   },
   "amz_B0DN6XN4VQ": {
@@ -32229,7 +32417,7 @@
     "url": "https://www.amazon.co.jp/dp/B0GSTMQB77",
     "seller_id": "Amazon.co.jp",
     "price_history": [],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "amz_B0FM4GRXV4": {
     "status": "on_sale",
@@ -32362,7 +32550,7 @@
         "timestamp": 1791087408
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m20109251654": {
     "status": "on_sale",
@@ -32784,7 +32972,7 @@
     "last_checked": 1794404499
   },
   "m57921644750": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 1100,
     "title": "【中古】メタルファイトベイブレード BBG-05 ゼロジーランチャー",
     "condition": "📦 Very Good",
@@ -32840,7 +33028,7 @@
         "timestamp": 1793973099
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m34199387153": {
     "status": "on_sale",
@@ -33898,7 +34086,7 @@
   },
   "m71201062112": {
     "status": "on_sale",
-    "price": 11500,
+    "price": 10000,
     "title": "メタルファイトベイブレード まとめ売り",
     "condition": "📦 Fair",
     "shipping": "📦 Buyer Pays",
@@ -33915,9 +34103,13 @@
       {
         "price": 11500,
         "timestamp": 1793712992
+      },
+      {
+        "price": 10000,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m99971958227": {
     "status": "on_sale",
@@ -34660,7 +34852,7 @@
   },
   "m84480668518": {
     "status": "on_sale",
-    "price": 27000,
+    "price": 23000,
     "title": "メタルファイト　ベイブレード まとめ売り",
     "condition": "📦 Fair",
     "shipping": "📦 Buyer Pays",
@@ -34685,9 +34877,13 @@
       {
         "price": 27000,
         "timestamp": 1794021724
+      },
+      {
+        "price": 23000,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m99229918924": {
     "status": "on_sale",
@@ -35312,7 +35508,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769,
+    "last_checked": 1797855974,
     "stock_qty": 15
   },
   "m76017534605": {
@@ -35737,7 +35933,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m20905601468": {
     "status": "on_sale",
@@ -35906,7 +36102,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m30322197969": {
     "status": "on_sale",
@@ -36383,7 +36579,7 @@
         "timestamp": 1791979347
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m49042198892": {
     "status": "on_sale",
@@ -36425,7 +36621,7 @@
         "timestamp": 1791640435
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "amz_B0FY74PZ7F": {
     "status": "on_sale",
@@ -36504,7 +36700,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769,
+    "last_checked": 1797855974,
     "stock_qty": null
   },
   "m45398533976": {
@@ -36864,7 +37060,7 @@
     "last_checked": 1795882648
   },
   "m51333585502": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 950,
     "title": "メタルファイトベイブレード「BB-78 ロックズラファ R145WB」 本体 1",
     "condition": "📦 Very Good",
@@ -36884,7 +37080,7 @@
         "timestamp": 1793456784
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m10035871873": {
     "status": "on_sale",
@@ -37033,7 +37229,7 @@
         "timestamp": 1791688592
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m63205680461": {
     "status": "on_sale",
@@ -37052,7 +37248,7 @@
         "timestamp": 1791688592
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m27503006320": {
     "status": "on_sale",
@@ -37071,7 +37267,7 @@
         "timestamp": 1791688592
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m61693230312": {
     "status": "on_sale",
@@ -37090,11 +37286,11 @@
         "timestamp": 1791688898
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m74677448396": {
     "status": "on_sale",
-    "price": 2000,
+    "price": 1900,
     "title": "スクリューカプリコーネ90MF 【メタルファイトベイブレード】",
     "condition": "📦 Excellent",
     "shipping": "📦 Buyer Pays",
@@ -37107,12 +37303,16 @@
       {
         "price": 2000,
         "timestamp": 1791688898
+      },
+      {
+        "price": 1900,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m74590518303": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 13000,
     "title": "ヘルクラウン130FB 【メタルファイトベイブレード】",
     "condition": "📦 Excellent",
@@ -37128,7 +37328,7 @@
         "timestamp": 1791689203
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "amz_B0HJ7CPXJ6": {
     "status": "sold",
@@ -37235,7 +37435,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m93266005058": {
     "status": "on_sale",
@@ -37354,7 +37554,7 @@
         "timestamp": 1791868600
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m73063206411": {
     "status": "on_sale",
@@ -37436,7 +37636,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m24958771536": {
     "status": "on_sale",
@@ -37513,7 +37713,7 @@
   },
   "m32965501023": {
     "status": "on_sale",
-    "price": 599,
+    "price": 399,
     "title": "メタルファイトベイブレード ケツァルコアトル90WFシール ステッカー",
     "condition": "🆕 Brand New/Unused",
     "shipping": "📦 Buyer Pays",
@@ -37534,9 +37734,13 @@
       {
         "price": 599,
         "timestamp": 1792488407
+      },
+      {
+        "price": 399,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m33167613537": {
     "status": "on_sale",
@@ -37700,7 +37904,7 @@
         "timestamp": 1792851706
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m32668874266": {
     "status": "on_sale",
@@ -37726,7 +37930,7 @@
     "last_checked": 1794404499
   },
   "m22969074077": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 13000,
     "title": "メタルファイトベイブレード バクシンベルゼブ",
     "condition": "📦 Very Good",
@@ -37758,7 +37962,7 @@
         "timestamp": 1793593588
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m10928509707": {
     "status": "on_sale",
@@ -37797,7 +38001,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m90496940951": {
     "status": "on_sale",
@@ -37820,7 +38024,7 @@
         "timestamp": 1792939606
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m29480705163": {
     "status": "on_sale",
@@ -37905,7 +38109,7 @@
         "timestamp": 1791781000
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m72701647299": {
     "status": "on_sale",
@@ -38442,7 +38646,7 @@
   },
   "m94440949006": {
     "status": "on_sale",
-    "price": 2000,
+    "price": 1600,
     "title": "ベイブレード メタルファイト 本体",
     "condition": "📦 Fair",
     "shipping": "📦 Buyer Pays",
@@ -38467,9 +38671,13 @@
       {
         "price": 2000,
         "timestamp": 1793962924
+      },
+      {
+        "price": 1600,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m71766734056": {
     "status": "on_sale",
@@ -38712,7 +38920,7 @@
   },
   "m29519238593": {
     "status": "on_sale",
-    "price": 21799,
+    "price": 19799,
     "title": "【ランブーセット】メテオエルドラゴ メタルファイトベイブレード",
     "condition": "📦 Very Good",
     "shipping": "📦 Buyer Pays",
@@ -38789,9 +38997,13 @@
       {
         "price": 21799,
         "timestamp": 1794311357
+      },
+      {
+        "price": 19799,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m89259814969": {
     "status": "on_sale",
@@ -39354,7 +39566,7 @@
   },
   "m48614430128": {
     "status": "on_sale",
-    "price": 2200,
+    "price": 1600,
     "title": "ベイブレード メタルファイト 本体",
     "condition": "📦 Fair",
     "shipping": "📦 Buyer Pays",
@@ -39383,13 +39595,17 @@
       {
         "price": 2200,
         "timestamp": 1793967096
+      },
+      {
+        "price": 1600,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m89910982156": {
     "status": "on_sale",
-    "price": 2200,
+    "price": 1500,
     "title": "ベイブレード メタルファイト 本体",
     "condition": "📦 Fair",
     "shipping": "📦 Buyer Pays",
@@ -39418,9 +39634,13 @@
       {
         "price": 2200,
         "timestamp": 1793967096
+      },
+      {
+        "price": 1500,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m15895186686": {
     "status": "on_sale",
@@ -40039,12 +40259,12 @@
     "last_checked": 1795884215
   },
   "m73038650535": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 6000,
-    "title": "メタルファイトベイブレード ライトニングエルドラゴ コロコロ限定版・通常版セット",
+    "title": "た*ょ様 メタルファイトベイブレード ライトニングエルドラゴ コロコロ限定版・通",
     "condition": "📦 Excellent",
     "shipping": "📦 Buyer Pays",
-    "category": "Bulk Lot",
+    "category": "Individual Bey",
     "availability": "",
     "image": "https://static.mercdn.net/thumb/item/jpeg/m73038650535_1.jpg?1791974860",
     "url": "https://jp.mercari.com/item/m73038650535",
@@ -40107,7 +40327,7 @@
         "timestamp": 1793783803
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m53784984643": {
     "status": "on_sale",
@@ -40347,7 +40567,7 @@
   },
   "amz_B0G2T2QPFS": {
     "status": "on_sale",
-    "price": 6008,
+    "price": 6025,
     "title": "ベイブレード X トランスフォーマー コラボ オプティマスプライム 7-70L & バンブルビー 1-60W",
     "condition": "🆕 Brand New (Amazon)",
     "shipping": "🚚 Prime / Amazon JP",
@@ -40408,9 +40628,13 @@
       {
         "price": 6008,
         "timestamp": 1797854769
+      },
+      {
+        "price": 6025,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1797854769,
+    "last_checked": 1797855974,
     "stock_qty": 8
   },
   "amz_B0GH8TNWVM": {
@@ -40932,7 +41156,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m46584693320": {
     "status": "on_sale",
@@ -41231,7 +41455,7 @@
   },
   "m69031585969": {
     "status": "on_sale",
-    "price": 28000,
+    "price": 25700,
     "title": "メタルファイトベイブレード BB32ハイブリッドウィール 対戦セット",
     "condition": "🆕 Brand New/Unused",
     "shipping": "📦 Buyer Pays",
@@ -41252,9 +41476,13 @@
       {
         "price": 28000,
         "timestamp": 1793671910
+      },
+      {
+        "price": 25700,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m21826959577": {
     "status": "on_sale",
@@ -41827,7 +42055,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m16583911715": {
     "status": "on_sale",
@@ -41901,7 +42129,7 @@
         "timestamp": 1792044700
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m23710713491": {
     "status": "on_sale",
@@ -41964,11 +42192,11 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m73026902215": {
     "status": "on_sale",
-    "price": 4258,
+    "price": 3833,
     "title": "月刊コロコロコミック 2010年11月号 No.391 ポケモン BW ベイブ",
     "condition": "📦 Excellent",
     "shipping": "📦 Buyer Pays",
@@ -41989,9 +42217,13 @@
       {
         "price": 4258,
         "timestamp": 1794088298
+      },
+      {
+        "price": 3833,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m69345518056": {
     "status": "on_sale",
@@ -42099,10 +42331,10 @@
         "timestamp": 1792056101
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m16321933995": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 3777,
     "title": "送料込　メタルファイトベイブレード　ランチャーグリップ　ランチャー",
     "condition": "📦 Fair",
@@ -42142,7 +42374,7 @@
         "timestamp": 1793790720
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m82668948036": {
     "status": "on_sale",
@@ -42211,9 +42443,9 @@
     "last_checked": 1795884224
   },
   "m48231755766": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 12500,
-    "title": "あ*り様 メタルファイトベイブレード ランダムブースター VOL3 まとめ売り",
+    "title": "メタルファイトベイブレード ランダムブースター VOL3 まとめ売り",
     "condition": "🆕 Brand New/Unused",
     "shipping": "📦 Buyer Pays",
     "category": "Bulk Lot",
@@ -42275,10 +42507,10 @@
         "timestamp": 1793671910
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m53000871801": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 4780,
     "title": "メタルファイトベイブレード　カウンターレオーネD125B",
     "condition": "📦 Very Good",
@@ -42330,7 +42562,7 @@
         "timestamp": 1794310597
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m95575283560": {
     "status": "on_sale",
@@ -42357,7 +42589,7 @@
         "timestamp": 1794234097
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m96358068134": {
     "status": "on_sale",
@@ -42666,7 +42898,7 @@
         "timestamp": 1792103190
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m68566360143": {
     "status": "on_sale",
@@ -42701,7 +42933,7 @@
   },
   "m29710782070": {
     "status": "on_sale",
-    "price": 2566,
+    "price": 2078,
     "title": "月刊コロコロコミック 2010年10月号 ポケモンBW ベイブレード　少年漫画",
     "condition": "📦 Excellent",
     "shipping": "📦 Buyer Pays",
@@ -42722,9 +42954,13 @@
       {
         "price": 2566,
         "timestamp": 1794088298
+      },
+      {
+        "price": 2078,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m80340259204": {
     "status": "on_sale",
@@ -43138,7 +43374,7 @@
         "timestamp": 1792821740
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m98787269266": {
     "status": "on_sale",
@@ -43408,7 +43644,7 @@
     "last_checked": 1794404499
   },
   "m28921446809": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 5800,
     "title": "【当時物】メタルファイトベイブレード カウンターレオーネ D125B",
     "condition": "📦 Excellent",
@@ -43436,7 +43672,7 @@
         "timestamp": 1794230202
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m89753010943": {
     "status": "on_sale",
@@ -43566,7 +43802,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m45331083538": {
     "status": "on_sale",
@@ -43597,7 +43833,7 @@
   },
   "m10896612386": {
     "status": "on_sale",
-    "price": 9800,
+    "price": 9500,
     "title": "バーンフェニックス90WF ブリザードバージョン",
     "condition": "🆕 Brand New/Unused",
     "shipping": "📦 Buyer Pays",
@@ -43614,9 +43850,13 @@
       {
         "price": 9800,
         "timestamp": 1794230202
+      },
+      {
+        "price": 9500,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m42901294642": {
     "status": "on_sale",
@@ -43782,7 +44022,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m92108690900": {
     "status": "on_sale",
@@ -43809,7 +44049,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m24823028615": {
     "status": "on_sale",
@@ -43972,7 +44212,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "amz_B0F98ZTN18": {
     "status": "on_sale",
@@ -44058,7 +44298,7 @@
         "timestamp": 1793193412
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m63385510796": {
     "status": "on_sale",
@@ -44077,7 +44317,7 @@
         "timestamp": 1792241191
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m90796145265": {
     "status": "on_sale",
@@ -44463,7 +44703,7 @@
         "timestamp": 1792251393
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m51292557363": {
     "status": "on_sale",
@@ -44543,7 +44783,7 @@
     "last_checked": 1794416228
   },
   "m45049191600": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 900,
     "title": "ライトランチャー2 （2セット） 【メタルファイトベイブレード】",
     "condition": "📦 Excellent",
@@ -44559,7 +44799,7 @@
         "timestamp": 1792251701
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m85016788285": {
     "status": "on_sale",
@@ -44996,7 +45236,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m50146791837": {
     "status": "sold",
@@ -45069,7 +45309,7 @@
         "timestamp": 1792312899
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m42239793518": {
     "status": "on_sale",
@@ -45221,7 +45461,7 @@
         "timestamp": 1792586099
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m35246627932": {
     "status": "on_sale",
@@ -45554,7 +45794,7 @@
         "timestamp": 1792586099
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m17873638588": {
     "status": "on_sale",
@@ -45987,7 +46227,7 @@
   },
   "m98966952580": {
     "status": "on_sale",
-    "price": 2999,
+    "price": 2555,
     "title": "メタルファイトベイブレード　ウインド クリアウィール",
     "condition": "📦 Excellent",
     "shipping": "📦 Buyer Pays",
@@ -46008,9 +46248,13 @@
       {
         "price": 2999,
         "timestamp": 1792996603
+      },
+      {
+        "price": 2555,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m34366792422": {
     "status": "on_sale",
@@ -46032,7 +46276,7 @@
     "last_checked": 1797854769
   },
   "m21736741094": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 799,
     "title": "メタルファイトベイブレード ライトウィール マッド マッドキャンサー等より",
     "condition": "🆕 Brand New/Unused",
@@ -46068,7 +46312,7 @@
         "timestamp": 1793868393
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m99002146868": {
     "status": "on_sale",
@@ -46161,7 +46405,7 @@
         "timestamp": 1792461091
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m63412474833": {
     "status": "on_sale",
@@ -46356,7 +46600,7 @@
         "timestamp": 1792489606
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m72739261449": {
     "status": "on_sale",
@@ -46379,7 +46623,7 @@
         "timestamp": 1792856514
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m16024211370": {
     "status": "on_sale",
@@ -46646,7 +46890,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m25498712512": {
     "status": "sold",
@@ -46708,7 +46952,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m47315793031": {
     "status": "on_sale",
@@ -46743,7 +46987,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m77501541469": {
     "status": "on_sale",
@@ -47200,7 +47444,7 @@
         "timestamp": 1792510596
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m23621525549": {
     "status": "on_sale",
@@ -47501,7 +47745,7 @@
         "timestamp": 1792817212
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m74957814643": {
     "status": "on_sale",
@@ -47520,7 +47764,7 @@
         "timestamp": 1792567919
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "2JJRHoMohUAgedpMrQzPAM": {
     "status": "on_sale",
@@ -47543,7 +47787,7 @@
         "timestamp": 1792586099
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m81226200204": {
     "status": "on_sale",
@@ -47660,7 +47904,7 @@
         "timestamp": 1792574206
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m69366365053": {
     "status": "sold",
@@ -48139,7 +48383,7 @@
   },
   "m31870739352": {
     "status": "on_sale",
-    "price": 4444,
+    "price": 4222,
     "title": "メタルファイトベイブレード　アヌビウス　フェイス、ウィールのみ",
     "condition": "📦 Fair",
     "shipping": "📦 Buyer Pays",
@@ -48165,9 +48409,13 @@
       {
         "price": 4444,
         "timestamp": 1793438493
+      },
+      {
+        "price": 4222,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m70445258652": {
     "status": "on_sale",
@@ -48691,7 +48939,7 @@
   },
   "m54092699429": {
     "status": "on_sale",
-    "price": 599,
+    "price": 399,
     "title": "ミニベイブレード メタルファイトベイブレード タカラトミー",
     "condition": "📦 Fair",
     "shipping": "📦 Buyer Pays",
@@ -48713,12 +48961,16 @@
       {
         "price": 599,
         "timestamp": 1793510226
+      },
+      {
+        "price": 399,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m95153602639": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 1300,
     "title": "ベイブレード",
     "condition": "📦 Very Good",
@@ -48759,7 +49011,7 @@
         "timestamp": 1794222123
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m93372987086": {
     "status": "on_sale",
@@ -49371,7 +49623,7 @@
         "timestamp": 1794067588
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m95492656349": {
     "status": "on_sale",
@@ -49406,9 +49658,9 @@
     "last_checked": 1794416228
   },
   "m37916661581": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 2980,
-    "title": "メタルファイト ベイブレード BB-75 ベイブレードデッキエントリー",
+    "title": "ナ*レ様 メタルファイト ベイブレード BB-75 ベイブレードデッキエントリー",
     "condition": "📦 Fair",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
@@ -49427,7 +49679,7 @@
         "timestamp": 1793510226
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m25684531494": {
     "status": "on_sale",
@@ -49447,7 +49699,7 @@
         "timestamp": 1792741439
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m73673166735": {
     "status": "on_sale",
@@ -49747,7 +49999,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m83548686757": {
     "status": "sold",
@@ -49991,7 +50243,7 @@
   },
   "m61030293667": {
     "status": "on_sale",
-    "price": 5800,
+    "price": 5500,
     "title": "美品メタルファイトベイブレード デスケツァルコアトル125RDF正規品",
     "condition": "📦 Excellent",
     "shipping": "📦 Buyer Pays",
@@ -50009,9 +50261,13 @@
       {
         "price": 5800,
         "timestamp": 1794011514
+      },
+      {
+        "price": 5500,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m32136694983": {
     "status": "on_sale",
@@ -50071,7 +50327,7 @@
         "timestamp": 1792806163
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m52535590627": {
     "status": "on_sale",
@@ -50111,10 +50367,10 @@
         "timestamp": 1792806399
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m53176442851": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 10500,
     "title": "【正規品】メタルファイトベイブレード フラッシュサジタリオ230WD",
     "condition": "📦 Excellent",
@@ -50131,7 +50387,7 @@
         "timestamp": 1792807725
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m53913704049": {
     "status": "on_sale",
@@ -50419,7 +50675,7 @@
         "timestamp": 1792823791
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m13425380692": {
     "status": "on_sale",
@@ -50499,7 +50755,7 @@
         "timestamp": 1792828312
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m81215276269": {
     "status": "on_sale",
@@ -50727,7 +50983,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m21785421549": {
     "status": "on_sale",
@@ -50827,7 +51083,7 @@
   },
   "amz_B0FH7976XT": {
     "status": "on_sale",
-    "price": 5713,
+    "price": 5709,
     "title": "BEY BLADE X X-Treme 拡張パック、ブレード3枚、ラチェット4個、ビット5個、バトルトップゲームおもちゃ、対象年齢8歳以上。",
     "condition": "🆕 Brand New (Amazon)",
     "shipping": "🚚 Prime / Amazon JP",
@@ -51117,9 +51373,13 @@
       {
         "price": 5713,
         "timestamp": 1797854769
+      },
+      {
+        "price": 5709,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m97471204367": {
     "status": "on_sale",
@@ -51239,16 +51499,16 @@
   },
   "m26057979907": {
     "status": "on_sale",
-    "price": 2000,
+    "price": 800,
     "title": "メタルファイトベイブレード メタルフェイス赤＋エスコルピオ　2個",
     "condition": "📦 Fair",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
     "availability": "",
     "stock_qty": null,
-    "image": "https://static.mercdn.net/thumb/item/webp/m26057979907_1.jpg?1792870510",
+    "image": "https://static.mercdn.net/thumb/item/jpeg/m26057979907_1.jpg?1792870510",
     "url": "https://jp.mercari.com/item/m26057979907",
-    "seller_id": "198581454",
+    "seller_id": 198581454,
     "price_history": [
       {
         "price": 5000,
@@ -51293,9 +51553,13 @@
       {
         "price": 2000,
         "timestamp": 1794100300
+      },
+      {
+        "price": 800,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404496
+    "last_checked": 1797855974
   },
   "m32005409593": {
     "status": "on_sale",
@@ -52079,7 +52343,7 @@
   },
   "m85485572855": {
     "status": "on_sale",
-    "price": 1000,
+    "price": 800,
     "title": "ベイブレード 本体 ロックエルスコルピオ クリアウィール パーツ",
     "condition": "📦 Very Good",
     "shipping": "📦 Buyer Pays",
@@ -52093,9 +52357,13 @@
       {
         "price": 1000,
         "timestamp": 1792927315
+      },
+      {
+        "price": 800,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m35484386419": {
     "status": "on_sale",
@@ -52143,10 +52411,10 @@
         "timestamp": 1792938390
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m81449865887": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 1540,
     "title": "ハル様 リクエスト 2点 まとめ商品",
     "condition": "📦 Excellent",
@@ -52167,7 +52435,7 @@
         "timestamp": 1792946799
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m59843430084": {
     "status": "on_sale",
@@ -52255,7 +52523,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m96706791841": {
     "status": "on_sale",
@@ -52303,7 +52571,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m53644570376": {
     "status": "on_sale",
@@ -52387,7 +52655,7 @@
         "timestamp": 1792943503
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m37550780668": {
     "status": "on_sale",
@@ -52643,7 +52911,7 @@
         "timestamp": 1794092534
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m52685578390": {
     "status": "on_sale",
@@ -52667,11 +52935,11 @@
         "timestamp": 1794092534
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m73905878912": {
     "status": "on_sale",
-    "price": 2500,
+    "price": 2000,
     "title": "メタルファイトベイブレード 入場者特典",
     "condition": "✨ Like New",
     "shipping": "📦 Buyer Pays",
@@ -52693,9 +52961,13 @@
       {
         "price": 2500,
         "timestamp": 1793366210
+      },
+      {
+        "price": 2000,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m11222444925": {
     "status": "on_sale",
@@ -52779,7 +53051,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m99000912805": {
     "status": "on_sale",
@@ -53187,7 +53459,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m32437602324": {
     "status": "on_sale",
@@ -53251,7 +53523,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m10686648788": {
     "status": "on_sale",
@@ -53310,7 +53582,7 @@
     "last_checked": 1795882648
   },
   "m53679751904": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 1300,
     "title": "フレイムビクシス230WD 【メタルファイトベイブレード】",
     "condition": "📦 Very Good",
@@ -53335,7 +53607,7 @@
         "timestamp": 1793868091
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m64966359830": {
     "status": "on_sale",
@@ -53395,7 +53667,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m73267949976": {
     "status": "on_sale",
@@ -53451,7 +53723,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m66873798984": {
     "status": "on_sale",
@@ -53483,7 +53755,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m82809265848": {
     "status": "on_sale",
@@ -53515,7 +53787,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m15831069322": {
     "status": "sold",
@@ -53579,7 +53851,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m57044888946": {
     "status": "on_sale",
@@ -53651,7 +53923,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m24125659452": {
     "status": "on_sale",
@@ -53682,7 +53954,7 @@
     "last_checked": 1794404189
   },
   "m45123326703": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 800,
     "title": "アースアクイラ145WD　【メタルファイトベイブレード】",
     "condition": "📦 Very Good",
@@ -53707,7 +53979,7 @@
         "timestamp": 1793868091
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m84210535360": {
     "status": "on_sale",
@@ -53743,7 +54015,7 @@
   },
   "m63084555367": {
     "status": "on_sale",
-    "price": 9800,
+    "price": 9000,
     "title": "【当時物】メタルファイトベイブレード 大量まとめ売り パーツ 改造セット 引退品",
     "condition": "📦 Very Good",
     "shipping": "📦 Buyer Pays",
@@ -53765,9 +54037,13 @@
       {
         "price": 9800,
         "timestamp": 1793868997
+      },
+      {
+        "price": 9000,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m91247326664": {
     "status": "sold",
@@ -54635,7 +54911,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m85225037974": {
     "status": "on_sale",
@@ -55259,7 +55535,7 @@
         "timestamp": 1793171202
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m12300682023": {
     "status": "on_sale",
@@ -55279,7 +55555,7 @@
         "timestamp": 1793172999
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m43004753599": {
     "status": "on_sale",
@@ -55595,7 +55871,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m41879367958": {
     "status": "on_sale",
@@ -55643,7 +55919,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m45880580622": {
     "status": "on_sale",
@@ -55811,7 +56087,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m89532690950": {
     "status": "on_sale",
@@ -56831,7 +57107,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m97181642696": {
     "status": "on_sale",
@@ -57447,7 +57723,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m55865652989": {
     "status": "on_sale",
@@ -57899,7 +58175,7 @@
         "timestamp": 1793436403
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m67219602950": {
     "status": "on_sale",
@@ -58274,9 +58550,9 @@
     "last_checked": 1795884224
   },
   "m53247162074": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 800,
-    "title": "メタルファイトベイブレード　グリップラバー",
+    "title": "パ*ン様 メタルファイトベイブレード　グリップラバー",
     "condition": "📦 Very Good",
     "shipping": "📦 Buyer Pays",
     "category": "Launcher",
@@ -58303,7 +58579,7 @@
         "timestamp": 1793981783
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m20560985289": {
     "status": "on_sale",
@@ -58435,7 +58711,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m28354717916": {
     "status": "on_sale",
@@ -58531,7 +58807,7 @@
   },
   "m34940612641": {
     "status": "on_sale",
-    "price": 1500,
+    "price": 1200,
     "title": "メタルファイトベイブレード",
     "condition": "📦 Very Good",
     "shipping": "📦 Buyer Pays",
@@ -58549,9 +58825,13 @@
       {
         "price": 1500,
         "timestamp": 1793790720
+      },
+      {
+        "price": 1200,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m37397858686": {
     "status": "on_sale",
@@ -58638,7 +58918,7 @@
     "last_checked": 1795884224
   },
   "m80030673307": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 1999,
     "title": "メタルファイトベイブレード エルドラゴデストロイF:Sスターター",
     "condition": "📦 Very Good",
@@ -58671,7 +58951,7 @@
         "timestamp": 1794067335
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m95610612521": {
     "status": "on_sale",
@@ -58810,7 +59090,7 @@
     "last_checked": 1794416228
   },
   "m97445517648": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 4755,
     "title": "メタルファイトベイブレード クライスシグナス145WD",
     "condition": "📦 Very Good",
@@ -58847,7 +59127,7 @@
         "timestamp": 1794282786
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m76618779534": {
     "status": "on_sale",
@@ -59162,7 +59442,7 @@
     "last_checked": 1794404189
   },
   "m44884906535": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 5500,
     "title": "メタルファイトベイブレード ディアブロネメシスX:D",
     "condition": "📦 Excellent",
@@ -59195,7 +59475,7 @@
         "timestamp": 1794316633
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m90309151862": {
     "status": "sold",
@@ -59658,7 +59938,7 @@
     "last_checked": 1794416228
   },
   "m73258013952": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 23500,
     "title": "メタルファイトベイブレードzero G 漫画全巻セット",
     "condition": "📦 Very Good",
@@ -59687,7 +59967,7 @@
         "timestamp": 1793900502
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m71912371735": {
     "status": "on_sale",
@@ -60231,7 +60511,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "amz_B0G6JDWLYY": {
     "status": "on_sale",
@@ -60246,10 +60526,10 @@
     "url": "https://www.amazon.co.jp/dp/B0G6JDWLYY",
     "seller_id": "Amazon.co.jp",
     "price_history": [],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m94988575772": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 1150,
     "title": "ハル様 リクエスト 2点 まとめ商品",
     "condition": "📦 Excellent",
@@ -60266,7 +60546,7 @@
         "timestamp": 1793570546
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m20667074293": {
     "status": "on_sale",
@@ -60338,7 +60618,7 @@
         "timestamp": 1793582788
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m85941470667": {
     "status": "on_sale",
@@ -60726,7 +61006,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m47659805285": {
     "status": "on_sale",
@@ -60878,7 +61158,7 @@
         "timestamp": 1793624547
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m98095537117": {
     "status": "on_sale",
@@ -61365,15 +61645,15 @@
     "last_checked": 1794404499
   },
   "m10859024399": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 1599,
-    "title": "メタルファイトベイブレード マーキュリーアヌビウス85XFブレイブVer.",
+    "title": "メタルファイトベイブレード マーキュリーアヌビウス85XFブレイブVer.+",
     "condition": "📦 Fair",
     "shipping": "📦 Buyer Pays",
     "category": "Individual Bey",
     "availability": "",
     "stock_qty": null,
-    "image": "https://static.mercdn.net/thumb/item/jpeg/m10859024399_1.jpg?1793699623",
+    "image": "https://static.mercdn.net/thumb/item/jpeg/m10859024399_1.jpg?1794661037",
     "url": "https://jp.mercari.com/item/m10859024399",
     "seller_id": 285924739,
     "price_history": [
@@ -61390,7 +61670,7 @@
         "timestamp": 1794067335
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m61190777838": {
     "status": "on_sale",
@@ -61410,7 +61690,7 @@
         "timestamp": 1793702806
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m68000328388": {
     "status": "on_sale",
@@ -61653,7 +61933,7 @@
     "last_checked": 1795884215
   },
   "m96400946621": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 2222,
     "title": "メタルファイトベイブレード アースアクイラ 三ツ矢サイダー",
     "condition": "📦 Excellent",
@@ -61670,7 +61950,7 @@
         "timestamp": 1793712992
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m86159963048": {
     "status": "on_sale",
@@ -61874,7 +62154,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m69922864858": {
     "status": "on_sale",
@@ -61949,7 +62229,7 @@
     "last_checked": 1795882648
   },
   "m94178093011": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 800,
     "title": "メタルファイトベイブレード　バーンフェニックス",
     "condition": "📦 Excellent",
@@ -61966,10 +62246,10 @@
         "timestamp": 1793743908
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m90566169723": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 1800,
     "title": "メタルファイトベイブレード　ライトニングエルドラゴ",
     "condition": "📦 Excellent",
@@ -61986,11 +62266,11 @@
         "timestamp": 1793743908
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m57195820654": {
     "status": "on_sale",
-    "price": 1500,
+    "price": 700,
     "title": "ストームペガシス105RF メタルファイトベイブレード",
     "condition": "📦 Excellent",
     "shipping": "📦 Buyer Pays",
@@ -62004,9 +62284,13 @@
       {
         "price": 1500,
         "timestamp": 1793743908
+      },
+      {
+        "price": 700,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m56879260880": {
     "status": "on_sale",
@@ -62030,10 +62314,10 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m15201029780": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 2200,
     "title": "メタルファイトベイブレード　エルドラゴデストロイ",
     "condition": "📦 Excellent",
@@ -62050,7 +62334,7 @@
         "timestamp": 1793744222
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m28027366164": {
     "status": "on_sale",
@@ -62310,7 +62594,7 @@
   },
   "m51555800371": {
     "status": "on_sale",
-    "price": 8500,
+    "price": 8000,
     "title": "メタルファイトベイブレードタカラトミー製品BB-16 ベイポインター",
     "condition": "🆕 Brand New/Unused",
     "shipping": "📦 Buyer Pays",
@@ -62324,9 +62608,13 @@
       {
         "price": 8500,
         "timestamp": 1793779337
+      },
+      {
+        "price": 8000,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m99921986056": {
     "status": "on_sale",
@@ -63022,7 +63310,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m47188884143": {
     "status": "on_sale",
@@ -63126,7 +63414,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m12524282554": {
     "status": "on_sale",
@@ -63634,7 +63922,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m45116063799": {
     "status": "on_sale",
@@ -63750,7 +64038,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m98591227189": {
     "status": "on_sale",
@@ -63926,7 +64214,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m91795206039": {
     "status": "on_sale",
@@ -63966,7 +64254,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m78973365905": {
     "status": "sold",
@@ -64018,7 +64306,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m46453828519": {
     "status": "on_sale",
@@ -64114,7 +64402,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m85318868696": {
     "status": "on_sale",
@@ -64378,7 +64666,7 @@
   },
   "m96869734121": {
     "status": "on_sale",
-    "price": 980,
+    "price": 300,
     "title": "ベイブレード カスタマイズシールコレクション ローソン限定",
     "condition": "📦 Excellent",
     "shipping": "📦 Buyer Pays",
@@ -64392,9 +64680,13 @@
       {
         "price": 980,
         "timestamp": 1793892306
+      },
+      {
+        "price": 300,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m40061635193": {
     "status": "on_sale",
@@ -64858,7 +65150,7 @@
         "timestamp": 1793947890
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m15905234951": {
     "status": "on_sale",
@@ -64878,7 +65170,7 @@
         "timestamp": 1793955720
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m64908333905": {
     "status": "on_sale",
@@ -64918,7 +65210,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m84822833063": {
     "status": "on_sale",
@@ -65126,7 +65418,7 @@
   },
   "m22804567342": {
     "status": "on_sale",
-    "price": 2200,
+    "price": 2000,
     "title": "メタルファイトベイブレード TAKARA TOMY シノビオロジャ",
     "condition": "📦 Excellent",
     "shipping": "📦 Buyer Pays",
@@ -65140,9 +65432,13 @@
       {
         "price": 2200,
         "timestamp": 1793970999
+      },
+      {
+        "price": 2000,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m81589967343": {
     "status": "on_sale",
@@ -65398,7 +65694,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m56905083609": {
     "status": "on_sale",
@@ -66125,7 +66421,7 @@
     "last_checked": 1797854769
   },
   "m63861728151": {
-    "status": "on_sale",
+    "status": "sold",
     "price": 3000,
     "title": "ベイブレード　ハイブリッドウィール改造セット(スタミナ&ディフェンス)　3",
     "condition": "📦 Fair",
@@ -66133,16 +66429,16 @@
     "category": "Bulk Lot",
     "availability": "",
     "stock_qty": null,
-    "image": "https://static.mercdn.net/thumb/item/webp/m63861728151_1.jpg?1790469798",
+    "image": "https://static.mercdn.net/thumb/item/jpeg/m63861728151_1.jpg?1790469798",
     "url": "https://jp.mercari.com/item/m63861728151",
-    "seller_id": "942346609",
+    "seller_id": 942346609,
     "price_history": [
       {
         "price": 3000,
         "timestamp": 1794089504
       }
     ],
-    "last_checked": 1794404496
+    "last_checked": 1797855974
   },
   "m27743579203": {
     "status": "on_sale",
@@ -66166,7 +66462,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m34140524625": {
     "status": "on_sale",
@@ -66794,7 +67090,7 @@
   },
   "m75077355065": {
     "status": "on_sale",
-    "price": 5222,
+    "price": 4999,
     "title": "メタルファイト ベイブレード お買い得プライス版",
     "condition": "🆕 Brand New/Unused",
     "shipping": "📦 Buyer Pays",
@@ -66808,9 +67104,13 @@
       {
         "price": 5222,
         "timestamp": 1794109609
+      },
+      {
+        "price": 4999,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1794404189
+    "last_checked": 1797855974
   },
   "m39893762741": {
     "status": "on_sale",
@@ -68306,7 +68606,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m83391376553": {
     "status": "on_sale",
@@ -69826,7 +70126,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m20272619048": {
     "status": "on_sale",
@@ -70938,7 +71238,7 @@
         "timestamp": 1795881705
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "2JZQt45hK2eRNPnUyMXyZV": {
     "status": "on_sale",
@@ -70962,7 +71262,7 @@
         "timestamp": 1795881705
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "2JZQt4ropd6AvqZBU9AJN7": {
     "status": "on_sale",
@@ -70986,7 +71286,7 @@
         "timestamp": 1795881705
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m83945224735": {
     "status": "on_sale",
@@ -71662,7 +71962,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m65483478004": {
     "status": "on_sale",
@@ -72750,7 +73050,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m43059953259": {
     "status": "on_sale",
@@ -73118,7 +73418,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m44054379826": {
     "status": "on_sale",
@@ -73586,7 +73886,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m32624369537": {
     "status": "on_sale",
@@ -74330,7 +74630,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m66074766945": {
     "status": "on_sale",
@@ -74830,7 +75130,7 @@
         "timestamp": 1795881705
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m25453726777": {
     "status": "on_sale",
@@ -75034,7 +75334,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m73122710136": {
     "status": "on_sale",
@@ -75258,7 +75558,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m85047235541": {
     "status": "on_sale",
@@ -75462,7 +75762,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m80755178670": {
     "status": "on_sale",
@@ -76606,7 +76906,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m71514669466": {
     "status": "on_sale",
@@ -76954,7 +77254,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m55619357857": {
     "status": "on_sale",
@@ -76978,7 +77278,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m83198646124": {
     "status": "on_sale",
@@ -77022,7 +77322,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m54368816019": {
     "status": "on_sale",
@@ -77086,7 +77386,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m40908978227": {
     "status": "on_sale",
@@ -77110,7 +77410,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m98856538446": {
     "status": "on_sale",
@@ -77482,7 +77782,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m30695443441": {
     "status": "on_sale",
@@ -77586,7 +77886,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m92241300430": {
     "status": "on_sale",
@@ -77690,7 +77990,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m42207846764": {
     "status": "on_sale",
@@ -77714,7 +78014,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "amz_B0FCYRBYS2": {
     "status": "sold",
@@ -77758,7 +78058,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m29084275235": {
     "status": "on_sale",
@@ -77838,7 +78138,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m82072848456": {
     "status": "on_sale",
@@ -77858,7 +78158,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m19069664068": {
     "status": "on_sale",
@@ -77878,7 +78178,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m17216698367": {
     "status": "on_sale",
@@ -77898,7 +78198,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m13831271671": {
     "status": "on_sale",
@@ -77918,7 +78218,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m25956296427": {
     "status": "on_sale",
@@ -77938,7 +78238,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m60478741057": {
     "status": "on_sale",
@@ -77958,7 +78258,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m48917533555": {
     "status": "on_sale",
@@ -77978,7 +78278,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m74424217365": {
     "status": "on_sale",
@@ -77998,7 +78298,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m76406992384": {
     "status": "on_sale",
@@ -78018,7 +78318,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m94769522487": {
     "status": "on_sale",
@@ -78038,7 +78338,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m70257873643": {
     "status": "on_sale",
@@ -78058,7 +78358,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m20960979308": {
     "status": "on_sale",
@@ -78078,7 +78378,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m25832446764": {
     "status": "on_sale",
@@ -78098,7 +78398,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m69585362350": {
     "status": "on_sale",
@@ -78118,7 +78418,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m84445125211": {
     "status": "on_sale",
@@ -78138,7 +78438,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m69291165885": {
     "status": "on_sale",
@@ -78158,7 +78458,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m78015533585": {
     "status": "on_sale",
@@ -78178,7 +78478,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m21480073846": {
     "status": "on_sale",
@@ -78198,7 +78498,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m43820558375": {
     "status": "on_sale",
@@ -78218,7 +78518,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m72811487118": {
     "status": "on_sale",
@@ -78238,7 +78538,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m66823099642": {
     "status": "on_sale",
@@ -78258,7 +78558,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m97981798164": {
     "status": "on_sale",
@@ -78278,7 +78578,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m53397048866": {
     "status": "on_sale",
@@ -78298,7 +78598,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m77690347984": {
     "status": "on_sale",
@@ -78318,7 +78618,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m84576265964": {
     "status": "on_sale",
@@ -78338,7 +78638,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m86325593887": {
     "status": "on_sale",
@@ -78358,7 +78658,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m20451902762": {
     "status": "on_sale",
@@ -78378,7 +78678,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m94678449112": {
     "status": "on_sale",
@@ -78398,7 +78698,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m75935589002": {
     "status": "on_sale",
@@ -78418,7 +78718,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m74867271105": {
     "status": "on_sale",
@@ -78438,7 +78738,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m13039820017": {
     "status": "on_sale",
@@ -78458,7 +78758,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m24709809570": {
     "status": "on_sale",
@@ -78478,7 +78778,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m85612295334": {
     "status": "on_sale",
@@ -78498,7 +78798,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m31589515238": {
     "status": "on_sale",
@@ -78518,7 +78818,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m80587996729": {
     "status": "on_sale",
@@ -78538,7 +78838,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m23002622781": {
     "status": "on_sale",
@@ -78558,7 +78858,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m12306921611": {
     "status": "on_sale",
@@ -78578,7 +78878,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m57858073667": {
     "status": "on_sale",
@@ -78598,7 +78898,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m71015839452": {
     "status": "on_sale",
@@ -78618,7 +78918,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m51312041210": {
     "status": "on_sale",
@@ -78638,7 +78938,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m99769348206": {
     "status": "on_sale",
@@ -78658,7 +78958,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m53037484334": {
     "status": "on_sale",
@@ -78678,7 +78978,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m10567113106": {
     "status": "on_sale",
@@ -78698,7 +78998,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m83423055083": {
     "status": "on_sale",
@@ -78718,7 +79018,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m49183017610": {
     "status": "on_sale",
@@ -78738,7 +79038,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m38182643006": {
     "status": "on_sale",
@@ -78758,7 +79058,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m54173052987": {
     "status": "on_sale",
@@ -78778,7 +79078,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m93150156808": {
     "status": "on_sale",
@@ -78798,7 +79098,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m26802691383": {
     "status": "on_sale",
@@ -78818,7 +79118,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m13825278977": {
     "status": "on_sale",
@@ -78838,7 +79138,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m48799993529": {
     "status": "on_sale",
@@ -78858,7 +79158,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m97394679369": {
     "status": "on_sale",
@@ -78878,7 +79178,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m35789508341": {
     "status": "on_sale",
@@ -78898,7 +79198,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m71264833438": {
     "status": "on_sale",
@@ -78918,7 +79218,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m54562867236": {
     "status": "on_sale",
@@ -78938,7 +79238,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m78835221934": {
     "status": "on_sale",
@@ -78958,7 +79258,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m92980949153": {
     "status": "on_sale",
@@ -78978,7 +79278,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m91975897323": {
     "status": "on_sale",
@@ -78998,7 +79298,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m28106561717": {
     "status": "on_sale",
@@ -79018,7 +79318,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m68460979582": {
     "status": "on_sale",
@@ -79038,7 +79338,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m82588835693": {
     "status": "on_sale",
@@ -79058,7 +79358,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m32985657988": {
     "status": "on_sale",
@@ -79078,7 +79378,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m14282005259": {
     "status": "on_sale",
@@ -79098,7 +79398,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m17337976718": {
     "status": "on_sale",
@@ -79118,7 +79418,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m70583219760": {
     "status": "on_sale",
@@ -79138,7 +79438,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m73996361818": {
     "status": "on_sale",
@@ -79158,7 +79458,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m46936504755": {
     "status": "on_sale",
@@ -79178,7 +79478,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m65762813123": {
     "status": "on_sale",
@@ -79198,7 +79498,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m38217009333": {
     "status": "on_sale",
@@ -79218,7 +79518,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m28720686352": {
     "status": "on_sale",
@@ -79238,7 +79538,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m21271407928": {
     "status": "on_sale",
@@ -79258,7 +79558,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m14874858767": {
     "status": "on_sale",
@@ -79278,7 +79578,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m12750719329": {
     "status": "on_sale",
@@ -79298,7 +79598,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m81661910965": {
     "status": "on_sale",
@@ -79318,7 +79618,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m57534077864": {
     "status": "on_sale",
@@ -79338,7 +79638,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m39115315047": {
     "status": "on_sale",
@@ -79358,7 +79658,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m20314998015": {
     "status": "on_sale",
@@ -79378,7 +79678,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m12176116775": {
     "status": "on_sale",
@@ -79398,7 +79698,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m43816054751": {
     "status": "on_sale",
@@ -79418,7 +79718,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m77601618412": {
     "status": "on_sale",
@@ -79438,7 +79738,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m94110809797": {
     "status": "on_sale",
@@ -79458,7 +79758,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m84065160611": {
     "status": "on_sale",
@@ -79478,7 +79778,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m10920284859": {
     "status": "on_sale",
@@ -79498,7 +79798,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m23967597162": {
     "status": "on_sale",
@@ -79518,7 +79818,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m74581698910": {
     "status": "on_sale",
@@ -79538,7 +79838,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m94343566932": {
     "status": "on_sale",
@@ -79558,7 +79858,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m24295047151": {
     "status": "on_sale",
@@ -79578,7 +79878,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m62403014516": {
     "status": "on_sale",
@@ -79598,7 +79898,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m69064144639": {
     "status": "on_sale",
@@ -79618,7 +79918,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m52178898993": {
     "status": "on_sale",
@@ -79638,7 +79938,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m67922324660": {
     "status": "on_sale",
@@ -79658,7 +79958,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m57370500982": {
     "status": "on_sale",
@@ -79678,7 +79978,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m40605387219": {
     "status": "on_sale",
@@ -79698,7 +79998,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m84175149943": {
     "status": "on_sale",
@@ -79718,7 +80018,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m58534257030": {
     "status": "on_sale",
@@ -79738,7 +80038,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m39607391566": {
     "status": "on_sale",
@@ -79758,7 +80058,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m68312355775": {
     "status": "on_sale",
@@ -79778,7 +80078,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m32061836540": {
     "status": "on_sale",
@@ -79798,7 +80098,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m64525343275": {
     "status": "on_sale",
@@ -79818,7 +80118,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m44354867229": {
     "status": "on_sale",
@@ -79838,7 +80138,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m47388474483": {
     "status": "on_sale",
@@ -79858,7 +80158,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m87287704509": {
     "status": "on_sale",
@@ -79878,7 +80178,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m98541083097": {
     "status": "on_sale",
@@ -79898,7 +80198,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m27202765391": {
     "status": "on_sale",
@@ -79918,7 +80218,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m41783431157": {
     "status": "on_sale",
@@ -79938,7 +80238,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m40852305416": {
     "status": "on_sale",
@@ -79958,7 +80258,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m94197170775": {
     "status": "on_sale",
@@ -79978,7 +80278,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m68855969536": {
     "status": "on_sale",
@@ -79998,7 +80298,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m64736031434": {
     "status": "on_sale",
@@ -80018,7 +80318,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m50124533356": {
     "status": "on_sale",
@@ -80038,7 +80338,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m58656688171": {
     "status": "on_sale",
@@ -80058,7 +80358,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m54896929692": {
     "status": "on_sale",
@@ -80078,7 +80378,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m88690045818": {
     "status": "on_sale",
@@ -80098,7 +80398,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m85483253580": {
     "status": "on_sale",
@@ -80118,7 +80418,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m89456028204": {
     "status": "on_sale",
@@ -80138,7 +80438,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m18382487956": {
     "status": "on_sale",
@@ -80158,7 +80458,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m96627903454": {
     "status": "on_sale",
@@ -80178,7 +80478,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m36788390440": {
     "status": "on_sale",
@@ -80198,7 +80498,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m85786129664": {
     "status": "on_sale",
@@ -80218,7 +80518,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m47447030342": {
     "status": "on_sale",
@@ -80238,7 +80538,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m51204011779": {
     "status": "on_sale",
@@ -80258,7 +80558,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m91859596967": {
     "status": "on_sale",
@@ -80278,7 +80578,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m77341293915": {
     "status": "on_sale",
@@ -80298,7 +80598,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m46813105271": {
     "status": "on_sale",
@@ -80318,7 +80618,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m55515004208": {
     "status": "on_sale",
@@ -80338,7 +80638,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m14340439872": {
     "status": "on_sale",
@@ -80358,7 +80658,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "2Jb762pc5PduiSGQKQa95F": {
     "status": "on_sale",
@@ -80378,7 +80678,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m45413638383": {
     "status": "on_sale",
@@ -80398,7 +80698,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m17617865985": {
     "status": "on_sale",
@@ -80418,7 +80718,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m78271706585": {
     "status": "on_sale",
@@ -80438,7 +80738,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m36328739943": {
     "status": "on_sale",
@@ -80458,7 +80758,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m34254035338": {
     "status": "on_sale",
@@ -80478,7 +80778,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m34208503612": {
     "status": "on_sale",
@@ -80498,7 +80798,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m13654500555": {
     "status": "on_sale",
@@ -80518,7 +80818,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m60085571645": {
     "status": "on_sale",
@@ -80538,7 +80838,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m20527111143": {
     "status": "on_sale",
@@ -80558,7 +80858,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m39794241995": {
     "status": "on_sale",
@@ -80578,7 +80878,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m21060642905": {
     "status": "on_sale",
@@ -80598,7 +80898,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m66713681358": {
     "status": "on_sale",
@@ -80618,7 +80918,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m53693079385": {
     "status": "on_sale",
@@ -80638,7 +80938,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m20930157516": {
     "status": "on_sale",
@@ -80658,7 +80958,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m16005621304": {
     "status": "on_sale",
@@ -80678,7 +80978,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m34246252463": {
     "status": "on_sale",
@@ -80698,7 +80998,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m74285120852": {
     "status": "on_sale",
@@ -80718,7 +81018,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m43574172666": {
     "status": "on_sale",
@@ -80738,7 +81038,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m72554989150": {
     "status": "on_sale",
@@ -80758,7 +81058,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m69900297583": {
     "status": "on_sale",
@@ -80778,7 +81078,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m75479902275": {
     "status": "on_sale",
@@ -80798,7 +81098,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m43194078125": {
     "status": "on_sale",
@@ -80818,7 +81118,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m12201469303": {
     "status": "on_sale",
@@ -80838,7 +81138,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "2JbAhK3XfZqBWJarxAfVwo": {
     "status": "on_sale",
@@ -80858,7 +81158,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m84139591834": {
     "status": "on_sale",
@@ -80878,7 +81178,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m83891454210": {
     "status": "on_sale",
@@ -80898,7 +81198,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m99519088553": {
     "status": "on_sale",
@@ -80918,7 +81218,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m23843607613": {
     "status": "on_sale",
@@ -80938,7 +81238,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m69912430399": {
     "status": "on_sale",
@@ -80958,7 +81258,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m60900645122": {
     "status": "on_sale",
@@ -80978,7 +81278,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m56728438223": {
     "status": "on_sale",
@@ -80998,7 +81298,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m48261981455": {
     "status": "on_sale",
@@ -81018,7 +81318,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m14871692179": {
     "status": "on_sale",
@@ -81038,7 +81338,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m55977231286": {
     "status": "on_sale",
@@ -81058,7 +81358,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m19159566584": {
     "status": "on_sale",
@@ -81078,7 +81378,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m48130091485": {
     "status": "on_sale",
@@ -81098,7 +81398,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m12314776405": {
     "status": "on_sale",
@@ -81118,7 +81418,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m88399634437": {
     "status": "on_sale",
@@ -81138,7 +81438,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m36684615598": {
     "status": "on_sale",
@@ -81158,7 +81458,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m27865439973": {
     "status": "on_sale",
@@ -81178,7 +81478,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m39804723908": {
     "status": "on_sale",
@@ -81198,7 +81498,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m12293769950": {
     "status": "on_sale",
@@ -81218,7 +81518,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m89085542145": {
     "status": "on_sale",
@@ -81238,7 +81538,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m44924175771": {
     "status": "on_sale",
@@ -81278,7 +81578,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m85616065071": {
     "status": "on_sale",
@@ -81298,7 +81598,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m88647258432": {
     "status": "on_sale",
@@ -81318,7 +81618,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m31787976240": {
     "status": "on_sale",
@@ -81378,7 +81678,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m57934351956": {
     "status": "on_sale",
@@ -81398,7 +81698,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m80461071297": {
     "status": "on_sale",
@@ -81418,7 +81718,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m46793522181": {
     "status": "on_sale",
@@ -81458,7 +81758,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m55799164194": {
     "status": "on_sale",
@@ -81478,7 +81778,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m17129495209": {
     "status": "on_sale",
@@ -81498,7 +81798,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m39791247658": {
     "status": "on_sale",
@@ -81518,7 +81818,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m34849306874": {
     "status": "on_sale",
@@ -81538,7 +81838,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m49184116315": {
     "status": "on_sale",
@@ -81558,7 +81858,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m70791871804": {
     "status": "on_sale",
@@ -81578,7 +81878,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m11950621399": {
     "status": "on_sale",
@@ -81598,7 +81898,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m25386498948": {
     "status": "on_sale",
@@ -81618,7 +81918,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m35621355036": {
     "status": "on_sale",
@@ -81638,7 +81938,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m39645249034": {
     "status": "on_sale",
@@ -81658,7 +81958,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m38036051309": {
     "status": "on_sale",
@@ -81678,7 +81978,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m97719858825": {
     "status": "on_sale",
@@ -81698,7 +81998,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m92679761957": {
     "status": "on_sale",
@@ -81718,7 +82018,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m37898819417": {
     "status": "on_sale",
@@ -81738,7 +82038,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m68762200382": {
     "status": "on_sale",
@@ -81758,7 +82058,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m29940730773": {
     "status": "on_sale",
@@ -81778,7 +82078,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m55492800499": {
     "status": "on_sale",
@@ -81798,7 +82098,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m31515967278": {
     "status": "on_sale",
@@ -81818,7 +82118,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m11603522245": {
     "status": "on_sale",
@@ -81838,7 +82138,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m70861488732": {
     "status": "on_sale",
@@ -81858,7 +82158,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m26856912381": {
     "status": "on_sale",
@@ -81878,7 +82178,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m91626102667": {
     "status": "on_sale",
@@ -81898,7 +82198,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m59062201278": {
     "status": "on_sale",
@@ -81918,7 +82218,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m23044070723": {
     "status": "on_sale",
@@ -81938,7 +82238,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m69257035806": {
     "status": "on_sale",
@@ -81958,7 +82258,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m94418406567": {
     "status": "on_sale",
@@ -82038,7 +82338,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m70560907757": {
     "status": "on_sale",
@@ -82058,7 +82358,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m36671314012": {
     "status": "on_sale",
@@ -82078,7 +82378,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m58346251624": {
     "status": "on_sale",
@@ -82098,7 +82398,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m37899715005": {
     "status": "on_sale",
@@ -82118,7 +82418,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m32451262599": {
     "status": "on_sale",
@@ -82158,7 +82458,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m79569169902": {
     "status": "on_sale",
@@ -82198,7 +82498,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m53952409804": {
     "status": "on_sale",
@@ -82218,7 +82518,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m79665646837": {
     "status": "on_sale",
@@ -82238,7 +82538,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "2Jb7XeXyqWPnHg2Yxq2rip": {
     "status": "on_sale",
@@ -82258,7 +82558,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m23185911969": {
     "status": "on_sale",
@@ -82278,7 +82578,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m27730412029": {
     "status": "on_sale",
@@ -82298,7 +82598,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "2Jb7C2JhtdpUnSJutirKgj": {
     "status": "on_sale",
@@ -82338,7 +82638,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m60301905944": {
     "status": "on_sale",
@@ -82378,7 +82678,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m75188867146": {
     "status": "on_sale",
@@ -82418,7 +82718,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m47727765833": {
     "status": "on_sale",
@@ -82438,7 +82738,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m23137854633": {
     "status": "on_sale",
@@ -82458,7 +82758,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m39173975236": {
     "status": "on_sale",
@@ -82478,7 +82778,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m58716498648": {
     "status": "on_sale",
@@ -82518,7 +82818,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m28583840593": {
     "status": "on_sale",
@@ -82538,7 +82838,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m60196427794": {
     "status": "on_sale",
@@ -82558,7 +82858,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m45807222751": {
     "status": "on_sale",
@@ -82578,7 +82878,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m34914195898": {
     "status": "on_sale",
@@ -82638,7 +82938,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m47703430074": {
     "status": "on_sale",
@@ -82658,7 +82958,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m23362132917": {
     "status": "on_sale",
@@ -82698,7 +82998,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m25916227512": {
     "status": "on_sale",
@@ -82738,7 +83038,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m43702882111": {
     "status": "on_sale",
@@ -82758,7 +83058,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m42525346892": {
     "status": "on_sale",
@@ -82818,7 +83118,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m84834467158": {
     "status": "on_sale",
@@ -83038,7 +83338,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m85583034263": {
     "status": "on_sale",
@@ -83058,7 +83358,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m58211057824": {
     "status": "on_sale",
@@ -83138,7 +83438,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m50721270273": {
     "status": "on_sale",
@@ -83158,7 +83458,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m46084317069": {
     "status": "on_sale",
@@ -83178,7 +83478,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m25383705227": {
     "status": "on_sale",
@@ -83198,7 +83498,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m20482583991": {
     "status": "on_sale",
@@ -83218,7 +83518,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m98877740526": {
     "status": "on_sale",
@@ -83238,7 +83538,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m99985269495": {
     "status": "on_sale",
@@ -83542,7 +83842,7 @@
   },
   "m75224595546": {
     "status": "on_sale",
-    "price": 720,
+    "price": 699,
     "title": "メタルファイトベイブレード ツール メタルフェイス",
     "condition": "📦 Excellent",
     "shipping": "📦 Buyer Pays",
@@ -83556,9 +83856,13 @@
       {
         "price": 720,
         "timestamp": 1797854769
+      },
+      {
+        "price": 699,
+        "timestamp": 1797855974
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m15688605014": {
     "status": "on_sale",
@@ -84598,7 +84902,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m73516565644": {
     "status": "on_sale",
@@ -84958,7 +85262,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m92837547317": {
     "status": "on_sale",
@@ -84978,7 +85282,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m82414561443": {
     "status": "on_sale",
@@ -84998,7 +85302,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "m46416687612": {
     "status": "on_sale",
@@ -85018,7 +85322,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "amz_B0HWKW3T35": {
     "status": "sold",
@@ -85068,7 +85372,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "amz_B0H8R3Z3JT": {
     "status": "on_sale",
@@ -85077,8 +85381,8 @@
     "condition": "🆕 Brand New (Amazon)",
     "shipping": "🚚 Prime / Amazon JP",
     "category": "Amazon Beyblade X",
-    "availability": "⚠️ Only 7 left",
-    "stock_qty": 7,
+    "availability": "⚠️ Only 6 left",
+    "stock_qty": 6,
     "image": "https://m.media-amazon.com/images/I/81AYmSl41xL._AC_UL320_.jpg",
     "url": "https://www.amazon.co.jp/dp/B0H8R3Z3JT",
     "seller_id": "Amazon.co.jp",
@@ -85088,7 +85392,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "amz_B0HRJNS68T": {
     "status": "sold",
@@ -85168,7 +85472,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "amz_B0H4PPV8MR": {
     "status": "sold",
@@ -85278,7 +85582,7 @@
         "timestamp": 1797854769
       }
     ],
-    "last_checked": 1797854769
+    "last_checked": 1797855974
   },
   "amz_B0G3GJL5VN": {
     "status": "sold",
@@ -85324,5 +85628,175 @@
     "seller_id": "Amazon.co.jp",
     "price_history": [],
     "last_checked": 1797854769
+  },
+  "m89939941808": {
+    "status": "on_sale",
+    "price": 11500,
+    "title": "ベイブレード　アースアクイラ　メタリックレッドVer.",
+    "condition": "🆕 Brand New/Unused",
+    "shipping": "📦 Buyer Pays",
+    "category": "Individual Bey",
+    "availability": "",
+    "stock_qty": null,
+    "image": "https://static.mercdn.net/thumb/item/webp/m89939941808_1.jpg?1797855559",
+    "url": "https://jp.mercari.com/item/m89939941808",
+    "seller_id": "404492970",
+    "price_history": [
+      {
+        "price": 11500,
+        "timestamp": 1797855974
+      }
+    ],
+    "last_checked": 1797855974
+  },
+  "m34545373097": {
+    "status": "on_sale",
+    "price": 43800,
+    "title": "【大量】ベイブレード バースト 計90点 引退品 まとめ スタジアム2個付",
+    "condition": "📦 Excellent",
+    "shipping": "📦 Buyer Pays",
+    "category": "Bulk Lot",
+    "availability": "",
+    "stock_qty": null,
+    "image": "https://static.mercdn.net/thumb/item/webp/m34545373097_1.jpg?1797855554",
+    "url": "https://jp.mercari.com/item/m34545373097",
+    "seller_id": "731145032",
+    "price_history": [
+      {
+        "price": 43800,
+        "timestamp": 1797855974
+      }
+    ],
+    "last_checked": 1797855974
+  },
+  "m15808695688": {
+    "status": "on_sale",
+    "price": 2300,
+    "title": "メタルファイトベイブレード バーンフェニックス 本体",
+    "condition": "📦 Very Good",
+    "shipping": "📦 Buyer Pays",
+    "category": "Individual Bey",
+    "availability": "",
+    "stock_qty": null,
+    "image": "https://static.mercdn.net/thumb/item/webp/m15808695688_1.jpg?1797343987",
+    "url": "https://jp.mercari.com/item/m15808695688",
+    "seller_id": "498739791",
+    "price_history": [
+      {
+        "price": 2300,
+        "timestamp": 1797855974
+      }
+    ],
+    "last_checked": 1797855974
+  },
+  "amz_B0HR87SKKG": {
+    "status": "sold",
+    "price": null,
+    "title": "タカラトミー(TAKARA TOMY) BEYBLADE X ベイブレードX BX-55 ランダムブースター Vol.12",
+    "condition": "🆕 Brand New (Amazon)",
+    "shipping": "🚚 Prime / Amazon JP",
+    "category": "Amazon Beyblade X",
+    "availability": "❌ Out of Stock",
+    "stock_qty": 0,
+    "image": "https://m.media-amazon.com/images/I/61LMpiwmH8L._AC_UL320_.jpg",
+    "url": "https://www.amazon.co.jp/dp/B0HR87SKKG",
+    "seller_id": "Amazon.co.jp",
+    "price_history": [],
+    "last_checked": 1797855974
+  },
+  "amz_B0HR75ZD4M": {
+    "status": "sold",
+    "price": null,
+    "title": "タカラトミー(TAKARA TOMY) BEYBLADE X ベイブレードX UX-22 スターター バニッシュルシファー WW",
+    "condition": "🆕 Brand New (Amazon)",
+    "shipping": "🚚 Prime / Amazon JP",
+    "category": "Amazon Beyblade X",
+    "availability": "❌ Out of Stock",
+    "stock_qty": 0,
+    "image": "https://m.media-amazon.com/images/I/61XYai7vsSL._AC_UL320_.jpg",
+    "url": "https://www.amazon.co.jp/dp/B0HR75ZD4M",
+    "seller_id": "Amazon.co.jp",
+    "price_history": [],
+    "last_checked": 1797855974
+  },
+  "amz_B0HPPLG4M4": {
+    "status": "on_sale",
+    "price": 8369,
+    "title": "X Pro 25ピースキット トップス12個 + アクセサリー13個 ランチャー3個、グリップ&ストレージボックス、スムーズで安定したスピンとカスタムバトル用に作られています誕生日、ホリデー、若い戦闘機向けのすぐに贈れるプロスタイルセット 6歳以上",
+    "condition": "🆕 Brand New (Amazon)",
+    "shipping": "🚚 Prime / Amazon JP",
+    "category": "Amazon Beyblade X",
+    "availability": "⚠️ Only 12 left",
+    "stock_qty": 12,
+    "image": "https://m.media-amazon.com/images/I/81RpokgXJTL._AC_UL320_.jpg",
+    "url": "https://www.amazon.co.jp/dp/B0HPPLG4M4",
+    "seller_id": "Amazon.co.jp",
+    "price_history": [
+      {
+        "price": 8369,
+        "timestamp": 1797855974
+      }
+    ],
+    "last_checked": 1797855974
+  },
+  "amz_B0HK7TP2BP": {
+    "status": "sold",
+    "price": null,
+    "title": "タカラトミー ベイブレード X CX-00 ティガレイジ FT3-60T BEYBLADE X コラボ商品",
+    "condition": "🆕 Brand New (Amazon)",
+    "shipping": "🚚 Prime / Amazon JP",
+    "category": "Amazon Beyblade X",
+    "availability": "❌ Out of Stock",
+    "stock_qty": 0,
+    "image": "https://m.media-amazon.com/images/I/51htg-UuW+L._AC_UL320_.jpg",
+    "url": "https://www.amazon.co.jp/dp/B0HK7TP2BP",
+    "seller_id": "Amazon.co.jp",
+    "price_history": [],
+    "last_checked": 1797855974
+  },
+  "amz_B0H4PM8QCF": {
+    "status": "sold",
+    "price": null,
+    "title": "タカラトミー(TAKARA TOMY) BEYBLADE X ベイブレードX BX-50 ランダムブースターVol.11",
+    "condition": "🆕 Brand New (Amazon)",
+    "shipping": "🚚 Prime / Amazon JP",
+    "category": "Amazon Beyblade X",
+    "availability": "❌ Out of Stock",
+    "stock_qty": 0,
+    "image": "https://m.media-amazon.com/images/I/61cP5emKf-L._AC_UL320_.jpg",
+    "url": "https://www.amazon.co.jp/dp/B0H4PM8QCF",
+    "seller_id": "Amazon.co.jp",
+    "price_history": [],
+    "last_checked": 1797855974
+  },
+  "amz_B0GS8PVZ2F": {
+    "status": "sold",
+    "price": null,
+    "title": "タカラトミー(TAKARA TOMY) BEYBLADE X ベイブレードX BX-00 スターター ストームスプリガン2-70M",
+    "condition": "🆕 Brand New (Amazon)",
+    "shipping": "🚚 Prime / Amazon JP",
+    "category": "Amazon Beyblade X",
+    "availability": "❌ Out of Stock",
+    "stock_qty": 0,
+    "image": "https://m.media-amazon.com/images/I/715fF9XOWgL._AC_UL320_.jpg",
+    "url": "https://www.amazon.co.jp/dp/B0GS8PVZ2F",
+    "seller_id": "Amazon.co.jp",
+    "price_history": [],
+    "last_checked": 1797855974
+  },
+  "amz_B0GMFHY6ZV": {
+    "status": "sold",
+    "price": null,
+    "title": "タカラトミー(TAKARA TOMY) CX-15 ブースター ラグナレイジFE4-55Y",
+    "condition": "🆕 Brand New (Amazon)",
+    "shipping": "🚚 Prime / Amazon JP",
+    "category": "Amazon Beyblade X",
+    "availability": "❌ Out of Stock",
+    "stock_qty": 0,
+    "image": "https://m.media-amazon.com/images/I/71HNhQey5TL._AC_UL320_.jpg",
+    "url": "https://www.amazon.co.jp/dp/B0GMFHY6ZV",
+    "seller_id": "Amazon.co.jp",
+    "price_history": [],
+    "last_checked": 1797855974
   }
 }
