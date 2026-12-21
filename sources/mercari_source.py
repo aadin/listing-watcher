@@ -1,6 +1,10 @@
 import asyncio
+import json
+import re
 
+import httpx
 from mercapi import Mercapi
+from mercapi.mercapi import Item, map_to_class
 from mercapi.requests import SearchRequestData
 
 # Multiple search queries to cast a wider net.  Each query is run
@@ -37,6 +41,23 @@ SEARCH_QUERIES = [
 
 MAX_PAGES = 3  # per query — ~120 items per page -> up to ~360 items per query
 
+BULK_RE = re.compile(r"まとめ売り|セット|大量")
+STADIUM_RE = re.compile(r"スタジアム|ベイスタジアム")
+LAUNCHER_RE = re.compile(r"ランチャー|グリップ|ワインダー")
+
+CONDITION_MAP = {
+    1: "🆕 Brand New/Unused",
+    2: "✨ Like New",
+    3: "📦 Excellent",
+    4: "📦 Very Good",
+    5: "📦 Fair",
+    6: "⚠️ Junk/Poor",
+}
+
+SHIPPING_MAP = {
+    1: "🚚 Free Shipping",
+    2: "📦 Buyer Pays",
+}
 
 
 def _find_next_page_token(results):
@@ -67,43 +88,27 @@ def _on_sale_status_filter():
 
 def _load_filter_auctions_config():
     try:
-        import json
-        with open("config.json", "r") as f:
+        with open("config.json", "r", encoding="utf-8") as f:
             cfg = json.load(f)
         return cfg.get("filter_auctions", True)
     except Exception:
         return True
 
 
-import re
-
 def resolve_condition(condition_id):
-    mapping = {
-        1: "🆕 Brand New/Unused",
-        2: "✨ Like New",
-        3: "📦 Excellent",
-        4: "📦 Very Good",
-        5: "📦 Fair",
-        6: "⚠️ Junk/Poor"
-    }
-    return mapping.get(condition_id, "📦 Used")
+    return CONDITION_MAP.get(condition_id, "📦 Used")
 
 
 def resolve_shipping(shipping_payer_id):
-    mapping = {
-        1: "🚚 Free Shipping",
-        2: "📦 Buyer Pays"
-    }
-    return mapping.get(shipping_payer_id, "")
+    return SHIPPING_MAP.get(shipping_payer_id, "")
 
 
 def auto_categorize(title):
-    title_lower = title.lower()
-    if re.search(r"まとめ売り|セット|大量", title_lower):
+    if BULK_RE.search(title):
         return "Bulk Lot"
-    if re.search(r"スタジアム|ベイスタジアム", title_lower):
+    if STADIUM_RE.search(title):
         return "Stadium"
-    if re.search(r"ランチャー|グリップ|ワインダー", title_lower):
+    if LAUNCHER_RE.search(title):
         return "Launcher"
     return "Individual Bey"
 
@@ -124,29 +129,29 @@ def check_is_auction(item):
 def parse_item(item):
     item_id = getattr(item, "id_", None) or getattr(item, "id", None)
     title = getattr(item, "name", "")
-    
+
     # Resolve condition
     cond_id = getattr(item, "item_condition_id", None)
     if cond_id is None:
         cond_obj = getattr(item, "item_condition", None)
         if cond_obj is not None:
             cond_id = getattr(cond_obj, "id_", None)
-    
+
     # Resolve shipping
     ship_id = getattr(item, "shipping_payer_id", None)
     if ship_id is None:
         ship_obj = getattr(item, "shipping_payer", None)
         if ship_obj is not None:
             ship_id = getattr(ship_obj, "id_", None)
-            
+
     # Resolve status
     status = getattr(item, "status", None)
     status_str = str(status).lower() if status is not None else "on_sale"
     normalized_status = "sold" if ("sold" in status_str or "trading" in status_str) else "on_sale"
-    
+
     # Price
     price = getattr(item, "price", 0)
-    
+
     # Image
     image = ""
     thumbnails = getattr(item, "thumbnails", [])
@@ -179,15 +184,33 @@ def parse_item(item):
     }
 
 
-async def _run_single_query(m, query, status_filter):
-    """Run one search query across up to MAX_PAGES pages."""
+async def _create_mercapi_client(max_connections=30):
+    m = Mercapi()
+    old_client = m._client
+    m._client = httpx.AsyncClient(
+        verify=False,
+        timeout=httpx.Timeout(20.0, connect=10.0),
+        limits=httpx.Limits(
+            max_connections=max_connections,
+            max_keepalive_connections=min(20, max_connections),
+        ),
+    )
+    try:
+        await old_client.aclose()
+    except Exception:
+        pass
+    return m
+
+
+async def _run_single_query(m, query, status_filter, filter_auctions, known_ids=None):
+    """Run one search query across up to MAX_PAGES pages, stopping early when a page is fully known."""
     keyword = query["keyword"]
     categories = query.get("categories", [])
     brands = query.get("brands", [])
-    filter_auctions = _load_filter_auctions_config()
 
     items = []
     page_token = None
+    pages_fetched = 0
 
     for page_num in range(1, MAX_PAGES + 1):
         search_kwargs = dict(
@@ -202,13 +225,15 @@ async def _run_single_query(m, query, status_filter):
             search_kwargs["brands"] = brands
 
         results = await m.search(keyword, **search_kwargs)
+        pages_fetched = page_num
 
         page_items = results.items
-        print(f"  [+] Page {page_num}: {len(page_items)} items")
+        unseen_on_page = 0
 
         for item in page_items:
-            # Parse item metadata
             parsed = parse_item(item)
+            if known_ids is None or parsed["id"] not in known_ids:
+                unseen_on_page += 1
 
             if parsed["status"] == "sold":
                 continue
@@ -218,32 +243,45 @@ async def _run_single_query(m, query, status_filter):
 
             items.append(parsed)
 
+        if known_ids is not None and page_items and unseen_on_page == 0:
+            break
+
         page_token = _find_next_page_token(results)
         if not page_token or not page_items:
             break
 
-    return items
+    return items, pages_fetched
 
 
-import httpx
+async def _fetch(filter_auctions=None, known_ids=None):
+    if filter_auctions is None:
+        filter_auctions = _load_filter_auctions_config()
 
-async def _fetch():
-    m = Mercapi()
-    m._client = httpx.AsyncClient(verify=False)
+    m = await _create_mercapi_client(max_connections=15)
     status_filter = _on_sale_status_filter()
+
+    async with m._client:
+        tasks = [
+            _run_single_query(m, query, status_filter, filter_auctions, known_ids=known_ids)
+            for query in SEARCH_QUERIES
+        ]
+        query_results = await asyncio.gather(*tasks, return_exceptions=True)
 
     seen_ids = set()
     all_items = []
 
-    for idx, query in enumerate(SEARCH_QUERIES, 1):
+    for idx, (query, result) in enumerate(zip(SEARCH_QUERIES, query_results), 1):
         keyword = query["keyword"]
         categories = query.get("categories", [])
         brands = query.get("brands", [])
         print(f"\n[Query {idx}/{len(SEARCH_QUERIES)}] "
               f"keyword={keyword}  categories={categories}  brands={brands}")
 
-        query_items = await _run_single_query(m, query, status_filter)
+        if isinstance(result, Exception):
+            print(f"  [!] Query failed: {result}")
+            continue
 
+        query_items, pages_fetched = result
         new_count = 0
         for item in query_items:
             if item["id"] not in seen_ids:
@@ -251,19 +289,19 @@ async def _fetch():
                 all_items.append(item)
                 new_count += 1
 
-        print(f"  [+] {len(query_items)} results, {new_count} new (after dedup)")
+        print(f"  [+] {len(query_items)} results across {pages_fetched} page(s), {new_count} new (after dedup)")
 
     return all_items
 
 
-def fetch_listings():
+def fetch_listings(filter_auctions=None, known_ids=None):
     print("=" * 60)
     print("Starting fetch...")
-    print(f"Running {len(SEARCH_QUERIES)} search queries")
+    print(f"Running {len(SEARCH_QUERIES)} search queries concurrently")
     print("=" * 60)
 
     try:
-        items = asyncio.run(_fetch())
+        items = asyncio.run(_fetch(filter_auctions=filter_auctions, known_ids=known_ids))
     except Exception as e:
         print(f"[!] Request failed: {e}")
         return []
@@ -274,36 +312,58 @@ def fetch_listings():
     return items
 
 
-async def fetch_items_status_async(item_ids):
-    m = Mercapi()
-    m._client = httpx.AsyncClient(verify=False)
-    semaphore = asyncio.Semaphore(10)
-    
+async def fetch_items_status_async(item_ids, concurrency=20):
+    m = await _create_mercapi_client(max_connections=max(20, concurrency + 5))
+    semaphore = asyncio.Semaphore(concurrency)
+
     async def fetch_one(item_id):
         async with semaphore:
-            try:
-                item = await m.item(item_id)
-                if item is None:
-                    return {"id": item_id, "status": "removed", "title": ""}
-                return parse_item(item)
-            except Exception as e:
-                # Handle deleted or invisible items (InvisibleItemException causes KeyError: 'data')
-                if isinstance(e, KeyError) and "data" in str(e):
-                    return {"id": item_id, "status": "removed", "title": ""}
-                
-                print(f"[!] Failed to fetch item {item_id}: {e}")
-                return {"id": item_id, "status": "error", "title": ""}
+            for attempt in range(2):
+                try:
+                    res = await m._client.send(m._item(item_id))
+                    if res.status_code == 404:
+                        return {"id": item_id, "status": "removed", "title": ""}
+                    if res.status_code == 429 or 500 <= res.status_code < 600:
+                        if attempt == 0:
+                            retry_after = res.headers.get("Retry-After")
+                            try:
+                                delay = min(float(retry_after), 5.0) if retry_after else 0.75
+                            except ValueError:
+                                delay = 0.75
+                            await asyncio.sleep(delay)
+                            continue
+                        return {"id": item_id, "status": "error", "title": ""}
+                    if res.status_code != 200:
+                        return {"id": item_id, "status": "error", "title": ""}
 
-    tasks = [fetch_one(item_id) for item_id in item_ids]
-    results = await asyncio.gather(*tasks)
-    return results
+                    body = res.json()
+                    if "data" not in body:
+                        # Invisible / deleted item response
+                        return {"id": item_id, "status": "removed", "title": ""}
+
+                    item = map_to_class(body["data"], Item)
+                    return parse_item(item)
+                except (httpx.TimeoutException, httpx.NetworkError) as e:
+                    if attempt == 0:
+                        await asyncio.sleep(0.5)
+                        continue
+                    print(f"[!] Failed to fetch item {item_id}: {e}")
+                    return {"id": item_id, "status": "error", "title": ""}
+                except Exception as e:
+                    print(f"[!] Failed to fetch item {item_id}: {e}")
+                    return {"id": item_id, "status": "error", "title": ""}
+            return {"id": item_id, "status": "error", "title": ""}
+
+    async with m._client:
+        tasks = [fetch_one(item_id) for item_id in item_ids]
+        return await asyncio.gather(*tasks)
 
 
-def fetch_items_status(item_ids):
+def fetch_items_status(item_ids, concurrency=20):
     if not item_ids:
         return []
     try:
-        return asyncio.run(fetch_items_status_async(item_ids))
+        return asyncio.run(fetch_items_status_async(item_ids, concurrency=concurrency))
     except Exception as e:
         print(f"[!] Failed to fetch items status: {e}")
         return []

@@ -1,7 +1,9 @@
+from concurrent.futures import ThreadPoolExecutor, as_completed
 import json
 import os
 import re
 import sys
+import threading
 import time
 import urllib3
 from bs4 import BeautifulSoup
@@ -31,7 +33,30 @@ HEADERS = {
     "sec-fetch-user": "?1"
 }
 
+AMAZON_COOKIES_LIST = [
+    {"name": "i18n-prefs", "value": "JPY", "domain": ".amazon.co.jp", "path": "/"},
+    {"name": "lc-acbjp", "value": "ja_JP", "domain": ".amazon.co.jp", "path": "/"},
+    {"name": "sp-cdn", "value": "L5Z9:JP", "domain": ".amazon.co.jp", "path": "/"},
+]
+AMAZON_COOKIES_DICT = {"i18n-prefs": "JPY", "lc-acbjp": "ja_JP", "sp-cdn": "L5Z9:JP"}
+
+BLOCKED_RESOURCE_TYPES = {"image", "stylesheet", "font", "media"}
+BROWSER_ARGS = [
+    "--disable-blink-features=AutomationControlled",
+    "--no-sandbox",
+    "--disable-setuid-sandbox",
+    "--disable-dev-shm-usage",
+    "--disable-gpu",
+    "--disable-infobars",
+    "--ignore-certificate-errors",
+]
+
 ASIN_REGEX = re.compile(r"(?:/dp/|/gp/product/|/d/|/asin/)([A-Z0-9]{10})", re.IGNORECASE)
+ASIN_FULL_RE = re.compile(r"[A-Z0-9]{10}", re.IGNORECASE)
+NON_DIGIT_RE = re.compile(r"[^\d]")
+QTY_JP_RE = re.compile(r"残り\s*(\d+)\s*点")
+QTY_EN_RE = re.compile(r"Only\s+(\d+)\s+left", re.IGNORECASE)
+PREORDER_DATE_RE = re.compile(r"(\d+月\d+日)発売予定")
 
 OUT_OF_STOCK_KEYWORDS = [
     "currently unavailable",
@@ -40,12 +65,95 @@ OUT_OF_STOCK_KEYWORDS = [
     "この商品は現在お取り扱いできません",
     "お取り扱いできません"
 ]
+OUT_OF_STOCK_KEYWORDS_LOWER = tuple(kw.lower() for kw in OUT_OF_STOCK_KEYWORDS)
+
+
+class _PlaywrightSession:
+    """Lazily initializes and reuses a single Chromium browser/context."""
+
+    def __init__(self):
+        self._playwright = None
+        self._browser = None
+        self._context = None
+        self._unavailable = False
+
+    def _ensure_context(self):
+        if self._context is not None:
+            return self._context
+        if self._unavailable:
+            return None
+
+        try:
+            from playwright.sync_api import sync_playwright
+        except ImportError:
+            self._unavailable = True
+            print("  [!] Playwright not installed. Skipping Playwright Amazon fetches.")
+            return None
+
+        self._playwright = sync_playwright().start()
+        self._browser = self._playwright.chromium.launch(headless=True, args=BROWSER_ARGS)
+        self._context = self._browser.new_context(
+            user_agent=HEADERS["User-Agent"],
+            locale="ja-JP",
+            viewport={"width": 1280, "height": 720},
+            extra_http_headers={
+                "Accept-Language": "ja-JP,ja;q=0.9,en-US;q=0.8,en;q=0.7",
+                "upgrade-insecure-requests": "1",
+            },
+        )
+        self._context.add_cookies(AMAZON_COOKIES_LIST)
+        self._context.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined})")
+
+        def _route_handler(route):
+            if route.request.resource_type in BLOCKED_RESOURCE_TYPES:
+                route.abort()
+            else:
+                route.continue_()
+
+        self._context.route("**/*", _route_handler)
+        return self._context
+
+    def new_page(self):
+        context = self._ensure_context()
+        if context is None:
+            return None
+        return context.new_page()
+
+    def close(self):
+        for resource in (self._context, self._browser):
+            if resource is not None:
+                try:
+                    resource.close()
+                except Exception:
+                    pass
+        if self._playwright is not None:
+            try:
+                self._playwright.stop()
+            except Exception:
+                pass
+        self._context = None
+        self._browser = None
+        self._playwright = None
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, exc_type, exc, tb):
+        self.close()
+
+
+def _is_captcha_html(html_lower):
+    return (
+        "captcha" in html_lower
+        or "robot check" in html_lower
+        or "api-services-support" in html_lower
+    )
 
 
 def extract_asin(url_or_id):
     if not url_or_id:
         return None
-    if re.fullmatch(r"[A-Z0-9]{10}", url_or_id, re.IGNORECASE):
+    if ASIN_FULL_RE.fullmatch(url_or_id):
         return url_or_id.upper()
     match = ASIN_REGEX.search(url_or_id)
     if match:
@@ -53,13 +161,13 @@ def extract_asin(url_or_id):
     return None
 
 
-def parse_search_or_store_page(html):
-    soup = BeautifulSoup(html, "html.parser")
+def _parse_search_soup(soup):
+    cards = soup.select("div[data-asin]")
     products = []
     seen_asins = set()
 
-    # 1. Standard Amazon Search Result Cards
-    for card in soup.select("div[data-asin]"):
+    # Standard Amazon Search Result Cards
+    for card in cards:
         asin = card.get("data-asin", "").strip().upper()
         if not asin or len(asin) != 10 or asin in seen_asins:
             continue
@@ -75,9 +183,13 @@ def parse_search_or_store_page(html):
 
         # Price
         price = None
-        p_elem = card.select_one(".priceToPay span.a-price-whole") or card.select_one(".a-price .a-offscreen") or card.select_one("span.a-price-whole")
+        p_elem = (
+            card.select_one(".priceToPay span.a-price-whole")
+            or card.select_one(".a-price .a-offscreen")
+            or card.select_one("span.a-price-whole")
+        )
         if p_elem:
-            clean = re.sub(r"[^\d]", "", p_elem.get_text(strip=True))
+            clean = NON_DIGIT_RE.sub("", p_elem.get_text(strip=True))
             if clean:
                 val = int(clean)
                 if val > 0:
@@ -85,16 +197,17 @@ def parse_search_or_store_page(html):
 
         # Availability & Stock status
         card_text = card.get_text(separator=" ", strip=True)
+        card_text_lower = card_text.lower()
         status = "on_sale"
         availability = "✅ In Stock"
         stock_qty = None
 
         is_preorder = "発売予定日" in card_text or "予約" in card_text
-        is_explicit_oos = any(kw.lower() in card_text.lower() for kw in OUT_OF_STOCK_KEYWORDS)
-        qty_match = re.search(r"残り\s*(\d+)\s*点", card_text) or re.search(r"Only\s+(\d+)\s+left", card_text, re.IGNORECASE)
+        is_explicit_oos = any(kw in card_text_lower for kw in OUT_OF_STOCK_KEYWORDS_LOWER)
+        qty_match = QTY_JP_RE.search(card_text) or QTY_EN_RE.search(card_text)
 
         if is_preorder:
-            match = re.search(r"(\d+月\d+日)発売予定", card_text)
+            match = PREORDER_DATE_RE.search(card_text)
             date_str = f" ({match.group(1)})" if match else ""
             availability = f"📦 Pre-order{date_str}"
             status = "on_sale"
@@ -132,94 +245,79 @@ def parse_search_or_store_page(html):
         })
         seen_asins.add(asin)
 
+    return products, len(cards)
+
+
+def parse_search_or_store_page(html):
+    soup = BeautifulSoup(html, "html.parser")
+    products, _ = _parse_search_soup(soup)
     return products
 
 
-def fetch_amazon_search_query(url, label=""):
-    try:
-        from playwright.sync_api import sync_playwright
-    except ImportError:
-        print("  [!] Playwright not installed. Skipping Amazon search fetch.")
-        return []
-
+def fetch_amazon_search_query(url, label="", pw_session=None):
     print(f"[Amazon] Fetching store/search: {label or url}...")
 
-    for attempt in range(1, 3):
-        try:
-            with sync_playwright() as p:
-                browser = p.chromium.launch(
-                    headless=True,
-                    args=[
-                        "--disable-blink-features=AutomationControlled",
-                        "--no-sandbox",
-                        "--disable-setuid-sandbox",
-                        "--disable-dev-shm-usage",
-                        "--disable-gpu",
-                        "--disable-infobars",
-                        "--ignore-certificate-errors"
-                    ]
-                )
-                context = browser.new_context(
-                    user_agent=HEADERS["User-Agent"],
-                    locale="ja-JP",
-                    viewport={"width": 1920, "height": 1080},
-                    extra_http_headers={
-                        "Accept-Language": "ja-JP,ja;q=0.9,en-US;q=0.8,en;q=0.7",
-                        "upgrade-insecure-requests": "1"
-                    }
-                )
-                context.add_cookies([
-                    {"name": "i18n-prefs", "value": "JPY", "domain": ".amazon.co.jp", "path": "/"},
-                    {"name": "lc-acbjp", "value": "ja_JP", "domain": ".amazon.co.jp", "path": "/"},
-                    {"name": "sp-cdn", "value": "L5Z9:JP", "domain": ".amazon.co.jp", "path": "/"}
-                ])
-                page = context.new_page()
-                page.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined})")
+    own_session = pw_session is None
+    session_mgr = _PlaywrightSession() if own_session else pw_session
 
-                response = page.goto(url, wait_until="domcontentloaded", timeout=40000)
+    try:
+        for attempt in range(1, 3):
+            page = None
+            try:
+                page = session_mgr.new_page()
+                if page is None:
+                    return []
+
+                response = page.goto(url, wait_until="domcontentloaded", timeout=25000)
                 status_code = response.status if response else "Unknown"
 
                 try:
-                    page.wait_for_selector("div[data-asin]", timeout=12000)
+                    page.wait_for_selector('div[data-asin]:not([data-asin=""])', timeout=8000)
                 except Exception:
                     pass
 
                 html = page.content()
                 final_url = page.url
                 page_title = page.title()
-                browser.close()
 
+                html_lower = html.lower()
+                is_captcha = _is_captcha_html(html_lower)
                 soup = BeautifulSoup(html, "html.parser")
-                cards = soup.select("div[data-asin]")
-                is_captcha = "captcha" in html.lower() or "robot check" in html.lower() or "api-services-support" in html.lower()
+                items, card_count = _parse_search_soup(soup)
 
-                # Print detailed debug info
                 print(f"  [DEBUG Attempt {attempt}] Status: {status_code} | Title: '{page_title}' | HTML: {len(html)} bytes | URL: {final_url}")
-                print(f"  [DEBUG Attempt {attempt}] data-asin cards found: {len(cards)} | CAPTCHA/Bot check: {is_captcha}")
+                print(f"  [DEBUG Attempt {attempt}] data-asin cards found: {card_count} | CAPTCHA/Bot check: {is_captcha}")
 
-                items = parse_search_or_store_page(html)
                 if items:
                     print(f"  [+] Discovered {len(items)} products from {label or url}")
                     return items
-                else:
-                    if is_captcha:
-                        print(f"  [!] Amazon CAPTCHA/bot check triggered on attempt {attempt}.")
-                    # Save debug HTML for inspection
+
+                if is_captcha:
+                    print(f"  [!] Amazon CAPTCHA/bot check triggered on attempt {attempt}.")
+                try:
+                    with open("debug_amazon.html", "w", encoding="utf-8") as f:
+                        f.write(html)
+                    print(f"  [DEBUG] Saved raw response to debug_amazon.html ({len(html)} bytes)")
+                except Exception:
+                    pass
+
+                if attempt < 2:
+                    print("  [*] Retrying with backoff...")
+                    time.sleep(2)
+            except Exception as e:
+                print(f"  [!] Attempt {attempt} error for {url}: {e}")
+                if attempt < 2:
+                    print("  [*] Retrying with backoff...")
+                    time.sleep(2)
+            finally:
+                if page is not None:
                     try:
-                        with open("debug_amazon.html", "w", encoding="utf-8") as f:
-                            f.write(html)
-                        print(f"  [DEBUG] Saved raw response to debug_amazon.html ({len(html)} bytes)")
+                        page.close()
                     except Exception:
                         pass
-
-                    if attempt < 2:
-                        print("  [*] Retrying with backoff...")
-                        time.sleep(3)
-        except Exception as e:
-            print(f"  [!] Attempt {attempt} error for {url}: {e}")
-            if attempt < 2:
-                print("  [*] Retrying with backoff...")
-                time.sleep(3)
+    finally:
+        if own_session:
+            session_mgr.close()
 
     print(f"  [-] Failed to extract products from {url}")
     return []
@@ -266,7 +364,7 @@ def _parse_single_product_html(html, asin):
         for sel in price_selectors:
             for p_elem in container.select(sel):
                 price_text = p_elem.get_text(strip=True)
-                clean_num = re.sub(r"[^\d]", "", price_text)
+                clean_num = NON_DIGIT_RE.sub("", price_text)
                 if clean_num:
                     val = int(clean_num)
                     if val > 0:
@@ -279,14 +377,15 @@ def _parse_single_product_html(html, asin):
 
     avail_elem = soup.find(id="availability")
     avail_text = avail_elem.get_text(strip=True) if avail_elem else ""
+    avail_text_lower = avail_text.lower()
     out_of_stock_div = soup.find(id="outOfStock")
 
     is_preorder = "発売予定日" in avail_text or "予約" in avail_text
-    is_explicit_oos = bool(out_of_stock_div) or any(kw.lower() in avail_text.lower() for kw in OUT_OF_STOCK_KEYWORDS)
-    qty_match = re.search(r"残り\s*(\d+)\s*点", avail_text) or re.search(r"Only\s+(\d+)\s+left", avail_text, re.IGNORECASE)
+    is_explicit_oos = bool(out_of_stock_div) or any(kw in avail_text_lower for kw in OUT_OF_STOCK_KEYWORDS_LOWER)
+    qty_match = QTY_JP_RE.search(avail_text) or QTY_EN_RE.search(avail_text)
 
     if is_preorder:
-        match = re.search(r"(\d+月\d+日)発売予定", avail_text)
+        match = PREORDER_DATE_RE.search(avail_text)
         date_str = f" ({match.group(1)})" if match else ""
         availability = f"📦 Pre-order{date_str}"
         status = "on_sale"
@@ -329,77 +428,81 @@ def _parse_single_product_html(html, asin):
     }
 
 
-def fetch_single_amazon_product(url_or_asin):
-    asin = extract_asin(url_or_asin)
-    if not asin:
-        return None
+def _fetch_single_amazon_http(asin, session=None):
     url = f"https://www.amazon.co.jp/dp/{asin}"
+    http = session or requests.Session()
+    own_http = session is None
     try:
-        session = requests.Session()
-        cookies = {"i18n-prefs": "JPY", "lc-acbjp": "ja_JP", "sp-cdn": "L5Z9:JP"}
-        r = session.get(url, headers=HEADERS, cookies=cookies, verify=False, timeout=20)
-        if r.status_code == 200 and "captcha" not in r.text.lower() and "robot check" not in r.text.lower():
+        r = http.get(url, headers=HEADERS, cookies=AMAZON_COOKIES_DICT, verify=False, timeout=15)
+        if r.status_code == 200 and not _is_captcha_html(r.text.lower()):
             parsed = _parse_single_product_html(r.text, asin)
             if parsed and parsed.get("title"):
                 return parsed
     except Exception:
         pass
-
-    # Playwright fallback if requests hits bot check / captcha
-    try:
-        from playwright.sync_api import sync_playwright
-        with sync_playwright() as p:
-            browser = p.chromium.launch(
-                headless=True,
-                args=[
-                    "--disable-blink-features=AutomationControlled",
-                    "--no-sandbox",
-                    "--disable-setuid-sandbox",
-                    "--disable-dev-shm-usage",
-                    "--disable-gpu",
-                    "--disable-infobars",
-                    "--ignore-certificate-errors"
-                ]
-            )
-            context = browser.new_context(
-                user_agent=HEADERS["User-Agent"],
-                locale="ja-JP",
-                viewport={"width": 1920, "height": 1080},
-                extra_http_headers={"Accept-Language": "ja-JP,ja;q=0.9,en-US;q=0.8,en;q=0.7"}
-            )
-            context.add_cookies([
-                {"name": "i18n-prefs", "value": "JPY", "domain": ".amazon.co.jp", "path": "/"},
-                {"name": "lc-acbjp", "value": "ja_JP", "domain": ".amazon.co.jp", "path": "/"},
-                {"name": "sp-cdn", "value": "L5Z9:JP", "domain": ".amazon.co.jp", "path": "/"}
-            ])
-            page = context.new_page()
-            page.add_init_script("Object.defineProperty(navigator, 'webdriver', {get: () => undefined})")
-            page.goto(url, wait_until="domcontentloaded", timeout=40000)
-            try:
-                page.wait_for_selector("#productTitle", timeout=10000)
-            except Exception:
-                pass
-            html = page.content()
-            browser.close()
-            parsed = _parse_single_product_html(html, asin)
-            if parsed and parsed.get("title"):
-                return parsed
-    except Exception as e:
-        print(f"  [!] Playwright fallback failed for {url}: {e}")
-
+    finally:
+        if own_http:
+            http.close()
     return None
 
 
-def fetch_amazon_listings(config_path="config.json"):
-    if not os.path.exists(config_path):
-        return []
-
+def _fetch_single_amazon_playwright(asin, pw_session):
+    url = f"https://www.amazon.co.jp/dp/{asin}"
+    page = None
     try:
-        with open(config_path, "r", encoding="utf-8") as f:
-            cfg = json.load(f)
+        page = pw_session.new_page()
+        if page is None:
+            return None
+        page.goto(url, wait_until="domcontentloaded", timeout=25000)
+        try:
+            page.wait_for_selector("#productTitle", timeout=8000)
+        except Exception:
+            pass
+        html = page.content()
+        parsed = _parse_single_product_html(html, asin)
+        if parsed and parsed.get("title"):
+            return parsed
     except Exception as e:
-        print(f"[!] Error loading config in amazon_source: {e}")
-        return []
+        print(f"  [!] Playwright fallback failed for {url}: {e}")
+    finally:
+        if page is not None:
+            try:
+                page.close()
+            except Exception:
+                pass
+    return None
+
+
+def fetch_single_amazon_product(url_or_asin, session=None, pw_session=None):
+    asin = extract_asin(url_or_asin)
+    if not asin:
+        return None
+
+    parsed = _fetch_single_amazon_http(asin, session=session)
+    if parsed:
+        return parsed
+
+    own_pw = pw_session is None
+    session_mgr = _PlaywrightSession() if own_pw else pw_session
+    try:
+        return _fetch_single_amazon_playwright(asin, session_mgr)
+    finally:
+        if own_pw:
+            session_mgr.close()
+
+
+def fetch_amazon_listings(config_path="config.json", config=None):
+    if config is None:
+        if not os.path.exists(config_path):
+            return []
+        try:
+            with open(config_path, "r", encoding="utf-8") as f:
+                cfg = json.load(f)
+        except Exception as e:
+            print(f"[!] Error loading config in amazon_source: {e}")
+            return []
+    else:
+        cfg = config
 
     searches = cfg.get("amazon_searches", [])
     watchlist = cfg.get("amazon_watchlist", [])
@@ -414,42 +517,84 @@ def fetch_amazon_listings(config_path="config.json"):
     seen_ids = set()
     all_items = []
 
-    # 1. Process store / search queries
-    for entry in searches:
-        if isinstance(entry, dict):
-            url = entry.get("url", "")
-            label = entry.get("label", "")
-        else:
-            url = str(entry)
-            label = ""
+    with _PlaywrightSession() as pw_session:
+        # 1. Process store / search queries using a single reused Chromium instance
+        for idx, entry in enumerate(searches):
+            if isinstance(entry, dict):
+                url = entry.get("url", "")
+                label = entry.get("label", "")
+            else:
+                url = str(entry)
+                label = ""
 
-        if not url:
-            continue
+            if not url:
+                continue
 
-        items = fetch_amazon_search_query(url, label=label)
-        for it in items:
-            if it["id"] not in seen_ids:
-                seen_ids.add(it["id"])
-                all_items.append(it)
-        time.sleep(1)
+            items = fetch_amazon_search_query(url, label=label, pw_session=pw_session)
+            for it in items:
+                if it["id"] not in seen_ids:
+                    seen_ids.add(it["id"])
+                    all_items.append(it)
+            if idx < len(searches) - 1:
+                time.sleep(0.5)
 
-    # 2. Process individual watchlist items (if any)
-    for entry in watchlist:
-        if isinstance(entry, dict):
-            url = entry.get("url", "")
-            label = entry.get("label", "")
-        else:
-            url = str(entry)
-            label = ""
+        # 2. Process individual watchlist items (concurrent HTTP first, shared Playwright fallback)
+        watchlist_asins = []
+        for entry in watchlist:
+            url = entry.get("url", "") if isinstance(entry, dict) else str(entry)
+            asin = extract_asin(url)
+            if asin and f"amz_{asin}" not in seen_ids and asin not in watchlist_asins:
+                watchlist_asins.append(asin)
 
-        asin = extract_asin(url)
-        if not asin or f"amz_{asin}" in seen_ids:
-            continue
+        if watchlist_asins:
+            fallback_asins = []
+            if len(watchlist_asins) == 1:
+                asin = watchlist_asins[0]
+                with requests.Session() as http_session:
+                    item = _fetch_single_amazon_http(asin, session=http_session)
+                if item:
+                    seen_ids.add(item["id"])
+                    all_items.append(item)
+                else:
+                    fallback_asins.append(asin)
+            else:
+                local_state = threading.local()
+                created_sessions = []
+                sessions_lock = threading.Lock()
 
-        item = fetch_single_amazon_product(url)
-        if item:
-            seen_ids.add(item["id"])
-            all_items.append(item)
+                def _fetch_with_thread_session(target_asin):
+                    sess = getattr(local_state, "session", None)
+                    if sess is None:
+                        sess = requests.Session()
+                        local_state.session = sess
+                        with sessions_lock:
+                            created_sessions.append(sess)
+                    return _fetch_single_amazon_http(target_asin, session=sess)
+
+                max_workers = min(4, len(watchlist_asins))
+                try:
+                    with ThreadPoolExecutor(max_workers=max_workers) as pool:
+                        future_to_asin = {
+                            pool.submit(_fetch_with_thread_session, asin): asin
+                            for asin in watchlist_asins
+                        }
+                        for future in as_completed(future_to_asin):
+                            asin = future_to_asin[future]
+                            item = future.result()
+                            if item:
+                                seen_ids.add(item["id"])
+                                all_items.append(item)
+                            else:
+                                fallback_asins.append(asin)
+                finally:
+                    for sess in created_sessions:
+                        sess.close()
+
+            for asin in fallback_asins:
+                item = _fetch_single_amazon_playwright(asin, pw_session)
+                if item:
+                    seen_ids.add(item["id"])
+                    all_items.append(item)
 
     print(f"[+] Total unique Amazon products found: {len(all_items)}")
     print("=" * 60)
